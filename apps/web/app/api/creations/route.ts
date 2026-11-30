@@ -179,7 +179,14 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const { userId, isPublic, ...restData } = validation.data;
+    const { userId: _clientUserId, isPublic, ...restData } = validation.data;
+
+    // Authenticate the user and use the session user ID (ignore client-provided userId)
+    const { data: { user }, error: authError } = await supabaseServer.auth.getUser();
+    if (authError || !user) {
+      return errorResponse('UNAUTHORIZED', 'Authentication required', 401);
+    }
+    const userId = user.id;
 
     // Convert isPublic to visibility and ensure required fields
     const creationData = {
