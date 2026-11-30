@@ -1,6 +1,6 @@
 #!/bin/bash
 set -e
 
-# Use global hooks directory
-cd "$HOME/.claude/hooks"
-cat | npx tsx skill-activation-prompt.ts
+# Resolve script relative to this hook's own directory (avoid global hooks dir)
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cat | npx tsx "$SCRIPT_DIR/skill-activation-prompt.ts"
