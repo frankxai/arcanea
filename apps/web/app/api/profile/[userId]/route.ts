@@ -62,6 +62,20 @@ export async function PATCH(
       return errorResponse('INVALID_INPUT', 'User ID is required', 400);
     }
 
+    // Require authentication and ensure the caller can only update their own profile
+    const {
+      data: { user },
+      error: authError,
+    } = await supabaseServer.auth.getUser();
+
+    if (authError || !user) {
+      return errorResponse('UNAUTHORIZED', 'Authentication required', 401);
+    }
+
+    if (user.id !== userId) {
+      return errorResponse('FORBIDDEN', 'You can only update your own profile', 403);
+    }
+
     // Parse request body
     const body = await parseRequestBody(request);
     if (!body) {
