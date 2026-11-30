@@ -96,7 +96,11 @@ export async function PATCH(
     }
 
     // Verify the authenticated user
-    const { user } = await requireAuth(request);
+    const { data: authData, error: authError } = await supabaseServer.auth.getUser();
+    if (authError || !authData.user) {
+      return errorResponse('UNAUTHORIZED', 'Authentication is required to update a creation', 401);
+    }
+    const user = authData.user;
 
     // Parse request body
     const body = await parseRequestBody(request);
