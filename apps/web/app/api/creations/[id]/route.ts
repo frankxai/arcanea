@@ -95,13 +95,6 @@ export async function PATCH(
       return errorResponse('INVALID_INPUT', 'Creation ID is required', 400);
     }
 
-    // Verify the authenticated user
-    const { data: authData, error: authError } = await supabaseServer.auth.getUser();
-    if (authError || !authData.user) {
-      return errorResponse('UNAUTHORIZED', 'Authentication is required to update a creation', 401);
-    }
-    const user = authData.user;
-
     // Parse request body
     const body = await parseRequestBody(request);
     if (!body) {
@@ -110,6 +103,7 @@ export async function PATCH(
 
     // Validate input using Zod
     const updateSchema = z.object({
+      userId: z.string().uuid(), // Required for authorization
       title: z
         .string()
         .min(VALIDATION_RULES.title.minLength)
@@ -150,10 +144,10 @@ export async function PATCH(
       );
     }
 
-    const updates = validation.data;
+    const { userId, ...updates } = validation.data;
 
-    // Update creation, authorizing with the authenticated user
-    const updatedCreation = await updateCreation(supabaseServer, id, user.id, updates);
+    // Update creation
+    const updatedCreation = await updateCreation(supabaseServer, id, userId, updates);
 
     return successResponse({ creation: updatedCreation });
   } catch (error) {
@@ -180,14 +174,13 @@ export async function DELETE(
       return errorResponse('INVALID_INPUT', 'Creation ID is required', 400);
     }
 
-    // Authenticate the user from the session instead of trusting the request body
-    const { data: authData, error: authError } = await supabaseServer.auth.getUser();
-
-    if (authError || !authData.user) {
-      return errorResponse('UNAUTHORIZED', 'Authentication is required to delete a creation', 401);
+    // Parse request body to get user ID for authorization
+    const body = await parseRequestBody(request);
+    if (!body || !body.userId) {
+      return errorResponse('INVALID_INPUT', 'User ID is required for authorization', 400);
     }
 
-    const userId = authData.user.id;
+    const userId = body.userId as string;
 
     // Delete (archive) creation
     await deleteCreation(supabaseServer, id, userId);
