@@ -35,12 +35,12 @@ list_pending() {
     local total=0
     
     for category in guardians bestiary luminors godbeasts archangels; do
-        if [ -d ".arcanea/lore/$category/staging" ]; then
-            local count=$(ls -1 ".arcanea/lore/$category/staging"/*.md 2>/dev/null | wc -l)
+        if [ -d "arcanea-lore/$category/staging" ]; then
+            local count=$(ls -1 "arcanea-lore/$category/staging"/*.md 2>/dev/null | wc -l)
             if [ $count -gt 0 ]; then
                 echo -e "${YELLOW}━━━ $category ($count files) ━━━${NC}"
                 
-                ls -1 ".arcanea/lore/$category/staging"/*.md 2>/dev/null | while read f; do
+                ls -1 "arcanea-lore/$category/staging"/*.md 2>/dev/null | while read f; do
                     fname=$(basename "$f" .md)
                     desc=$(grep "^description:" "$f" 2>/dev/null | cut -d'"' -f2)
                     echo -e "  ⏳ $fname"
@@ -59,8 +59,8 @@ list_pending() {
 approve_file() {
     local category=$1
     local filename=$2
-    local staging_file=".arcanea/lore/$category/staging/$filename.md"
-    local production_file=".arcanea/lore/$category/production/$filename.md"
+    local staging_file="arcanea-lore/$category/staging/$filename.md"
+    local production_file="arcanea-lore/$category/production/$filename.md"
     
     if [ ! -f "$staging_file" ]; then
         echo -e "${RED}File not found in staging: $staging_file${NC}"
@@ -118,7 +118,7 @@ approve_file() {
     fi
     
     # Create production directory if needed
-    mkdir -p ".arcanea/lore/$category/production"
+    mkdir -p "arcanea-lore/$category/production"
     
     # Copy to production
     cp "$staging_file" "$production_file"
@@ -142,15 +142,7 @@ approve_file() {
 reject_file() {
     local category=$1
     local filename=$2
-    local staging_file=".arcanea/lore/$category/staging/$filename.md"
-    
-    if [ ! -f "$staging_file" ]; then
-        echo -e "${RED}File not found: $staging_file${NC}"
-        return 1
-    fi
-    
-    echo -e "${BOLD}${RED}═══ REJECTING: $filename ═══${NC}"
-    echo ""
+    local staging_file="arcanea-lore/$category/staging/$filename.md"
     
     if [ ! -f "$staging_file" ]; then
         echo -e "${RED}File not found: $staging_file${NC}"
