@@ -49,7 +49,7 @@ const ARCANEA_CONFIG = {
 // Middleware Stack
 app.use(helmet({ contentSecurityPolicy: false }));
 app.use(compression());
-app.use(cors({ origin: true, credentials: true }));
+app.use(cors({ origin: (process.env.CORS_ORIGINS ?? 'http://localhost:3000').split(',').map(o => o.trim()), credentials: true }));
 app.use(express.json({ limit: '10mb' }));
 app.use(express.static('public'));
 
