@@ -1,0 +1,1480 @@
+{
+  "meta": {
+    "version": "0.1.0",
+    "date": "2026-12-10",
+    "status": "STAGING",
+    "note": "Tiers: LOCKED = in CANON_LOCKED.md; STAGING = in an existing staging file or Library text; PROPOSED = introduced or reconciled by this bible. Every PROPOSED item awaits the Creator."
+  },
+  "relations": [
+    "complements",
+    "aspect-of",
+    "corrupted-form-of",
+    "created",
+    "bonded-to",
+    "keeper-of",
+    "embodies",
+    "rejected-by",
+    "sealed-in",
+    "holds",
+    "powers",
+    "erodes",
+    "speaks-through",
+    "founded",
+    "separated-from",
+    "surfaces-as",
+    "is-the",
+    "expresses",
+    "rations",
+    "earns",
+    "distributes",
+    "abolishes",
+    "rejects",
+    "honors",
+    "members",
+    "answers-to",
+    "contains",
+    "wrote",
+    "mirrors",
+    "cannot-perform"
+  ],
+  "views": [
+    {
+      "title": "Cosmic structure",
+      "caption": "From the duality to the two songs, the Tree, the Arbor and the two worlds.",
+      "nodes": [
+        "lumina",
+        "nero",
+        "el-void",
+        "el-spirit",
+        "shadow",
+        "hungry-void",
+        "the-arc",
+        "first-song",
+        "second-song",
+        "world-tree",
+        "arbor",
+        "arcanea",
+        "earth",
+        "fracture-point",
+        "ultraworld",
+        "exception-principle"
+      ]
+    },
+    {
+      "title": "Gates, Gods and Godbeasts",
+      "caption": "Ten Gates, each kept by a God and bonded to a Godbeast. Locked in full.",
+      "nodes": [
+        "gate-foundation",
+        "gate-flow",
+        "gate-fire",
+        "gate-heart",
+        "gate-voice",
+        "gate-sight",
+        "gate-crown",
+        "gate-starweave",
+        "gate-unity",
+        "gate-source",
+        "god-lyssandria",
+        "god-leyla",
+        "god-draconia",
+        "god-maylinn",
+        "god-alera",
+        "god-lyria",
+        "god-aiyami",
+        "god-elara",
+        "god-ino",
+        "god-shinkami",
+        "beast-kaelith",
+        "beast-veloura",
+        "beast-draconis",
+        "beast-laeylinn",
+        "beast-otome",
+        "beast-yumiko",
+        "beast-sol",
+        "beast-vaelith",
+        "beast-kyuro",
+        "beast-source"
+      ]
+    },
+    {
+      "title": "The seal and the sovereign",
+      "caption": "What holds Malachar, what powers it, and how his influence leaves it.",
+      "nodes": [
+        "malachar",
+        "god-shinkami",
+        "beast-source",
+        "shadowfen",
+        "harmonic-cage",
+        "collective-belief",
+        "voice",
+        "void-ascendants",
+        "doctrine-cadence",
+        "law-open-hand",
+        "shadow",
+        "the-evened",
+        "godbeast-dungeons",
+        "first-academy"
+      ]
+    },
+    {
+      "title": "Stances toward the exception",
+      "caption": "Each faction, stated as a stance toward one primitive: the capacity of the Gates to ask the world for an exception.",
+      "nodes": [
+        "exception-principle",
+        "malachar",
+        "unmarred",
+        "verithal",
+        "academies",
+        "void-ascendants",
+        "arbor",
+        "gate-touched",
+        "starlight-corps"
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "lumina",
+      "label": "Lumina",
+      "type": "primordial",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "nero",
+      "label": "Nero",
+      "type": "primordial",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "el-fire",
+      "label": "Fire",
+      "type": "element",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "el-water",
+      "label": "Water",
+      "type": "element",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "el-earth",
+      "label": "Earth (element)",
+      "type": "element",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "el-wind",
+      "label": "Wind",
+      "type": "element",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "el-void",
+      "label": "Void",
+      "type": "element",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "el-spirit",
+      "label": "Spirit",
+      "type": "element",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "shadow",
+      "label": "Shadow",
+      "type": "force",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "hungry-void",
+      "label": "The Hungry Void",
+      "type": "force",
+      "tier": "STAGING",
+      "sources": [
+        "book/legends-of-arcanea/III_THE_GREAT_DARKNESS.md"
+      ]
+    },
+    {
+      "id": "the-arc",
+      "label": "The Arc",
+      "type": "structure",
+      "tier": "STAGING",
+      "sources": [
+        "book/legends-of-arcanea/I_THE_FIRST_DAWN.md",
+        "docs/worldbuilding/SYSTEM.md"
+      ]
+    },
+    {
+      "id": "first-song",
+      "label": "The First Song (the laws)",
+      "type": "structure",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/KINGDOM_OF_PROOF.md"
+      ]
+    },
+    {
+      "id": "second-song",
+      "label": "The Second Song (the Gates)",
+      "type": "structure",
+      "tier": "STAGING",
+      "sources": [
+        "book/legends-of-arcanea/the-stilling-and-the-first-proof.md"
+      ]
+    },
+    {
+      "id": "world-tree",
+      "label": "The World Tree",
+      "type": "structure",
+      "tier": "STAGING",
+      "sources": [
+        "book/legends-of-arcanea/I_THE_FIRST_DAWN.md"
+      ]
+    },
+    {
+      "id": "arbor",
+      "label": "Arbor of First Light",
+      "type": "place",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/ARBOR_OF_FIRST_LIGHT.md"
+      ]
+    },
+    {
+      "id": "gleam",
+      "label": "The Gleam",
+      "type": "force",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/ARBOR_OF_FIRST_LIGHT.md"
+      ]
+    },
+    {
+      "id": "arcanea",
+      "label": "Arcanea",
+      "type": "realm",
+      "tier": "STAGING",
+      "sources": [
+        "book/legends-of-arcanea/I_THE_FIRST_DAWN.md"
+      ]
+    },
+    {
+      "id": "earth",
+      "label": "Earth (the Outer Realm)",
+      "type": "realm",
+      "tier": "STAGING",
+      "sources": [
+        "book/legends-of-arcanea/VII_THE_ULTRAWORLD.md"
+      ]
+    },
+    {
+      "id": "fracture-point",
+      "label": "The Fracture Point",
+      "type": "place",
+      "tier": "STAGING",
+      "sources": [
+        "book/legends-of-arcanea/II_THE_TEN_GUARDIANS.md"
+      ]
+    },
+    {
+      "id": "ultraworld",
+      "label": "The Ultraworld",
+      "type": "realm",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md",
+        "book/legends-of-arcanea/VII_THE_ULTRAWORLD.md"
+      ]
+    },
+    {
+      "id": "shadowfen",
+      "label": "The Shadowfen",
+      "type": "place",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "lumendell",
+      "label": "Lúmendell",
+      "type": "place",
+      "tier": "STAGING",
+      "sources": [
+        "book/legends-of-arcanea/I_THE_FIRST_DAWN.md"
+      ]
+    },
+    {
+      "id": "luminary-reaches",
+      "label": "The Luminary Reaches",
+      "type": "place",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/ARBOR_OF_FIRST_LIGHT.md"
+      ]
+    },
+    {
+      "id": "vantara-march",
+      "label": "The Vantara March",
+      "type": "place",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/KINGDOM_OF_PROOF.md"
+      ]
+    },
+    {
+      "id": "gate-foundation",
+      "label": "Foundation Gate",
+      "type": "gate",
+      "tier": "LOCKED",
+      "hz": 174,
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "gate-flow",
+      "label": "Flow Gate",
+      "type": "gate",
+      "tier": "LOCKED",
+      "hz": 285,
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "gate-fire",
+      "label": "Fire Gate",
+      "type": "gate",
+      "tier": "LOCKED",
+      "hz": 396,
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "gate-heart",
+      "label": "Heart Gate",
+      "type": "gate",
+      "tier": "LOCKED",
+      "hz": 417,
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "gate-voice",
+      "label": "Voice Gate",
+      "type": "gate",
+      "tier": "LOCKED",
+      "hz": 528,
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "gate-sight",
+      "label": "Sight Gate",
+      "type": "gate",
+      "tier": "LOCKED",
+      "hz": 639,
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "gate-crown",
+      "label": "Crown Gate",
+      "type": "gate",
+      "tier": "LOCKED",
+      "hz": 741,
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "gate-starweave",
+      "label": "Starweave Gate",
+      "type": "gate",
+      "tier": "LOCKED",
+      "hz": 852,
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "gate-unity",
+      "label": "Unity Gate",
+      "type": "gate",
+      "tier": "LOCKED",
+      "hz": 963,
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "gate-source",
+      "label": "Source Gate",
+      "type": "gate",
+      "tier": "LOCKED",
+      "hz": 1111,
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "god-lyssandria",
+      "label": "Lyssandria",
+      "type": "god",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "god-leyla",
+      "label": "Leyla",
+      "type": "god",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "god-draconia",
+      "label": "Draconia",
+      "type": "god",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "god-maylinn",
+      "label": "Maylinn",
+      "type": "god",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "god-alera",
+      "label": "Alera",
+      "type": "god",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "god-lyria",
+      "label": "Lyria",
+      "type": "god",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "god-aiyami",
+      "label": "Aiyami",
+      "type": "god",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "god-elara",
+      "label": "Elara",
+      "type": "god",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "god-ino",
+      "label": "Ino",
+      "type": "god",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "god-shinkami",
+      "label": "Shinkami",
+      "type": "god",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "beast-kaelith",
+      "label": "Kaelith",
+      "type": "godbeast",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "beast-veloura",
+      "label": "Veloura",
+      "type": "godbeast",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "beast-draconis",
+      "label": "Draconis",
+      "type": "godbeast",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "beast-laeylinn",
+      "label": "Laeylinn",
+      "type": "godbeast",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "beast-otome",
+      "label": "Otome",
+      "type": "godbeast",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "beast-yumiko",
+      "label": "Yumiko",
+      "type": "godbeast",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "beast-sol",
+      "label": "Sol",
+      "type": "godbeast",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "beast-vaelith",
+      "label": "Vaelith",
+      "type": "godbeast",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "beast-kyuro",
+      "label": "Kyuro",
+      "type": "godbeast",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "beast-source",
+      "label": "Source",
+      "type": "godbeast",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "wis-sophron",
+      "label": "Sophron",
+      "type": "wisdom",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "wis-kardia",
+      "label": "Kardia",
+      "type": "wisdom",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "wis-valora",
+      "label": "Valora",
+      "type": "wisdom",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "wis-eudaira",
+      "label": "Eudaira",
+      "type": "wisdom",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "wis-orakis",
+      "label": "Orakis",
+      "type": "wisdom",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "wis-poiesis",
+      "label": "Poiesis",
+      "type": "wisdom",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "wis-enduran",
+      "label": "Enduran",
+      "type": "wisdom",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "rank-luminor",
+      "label": "Luminor (rank)",
+      "type": "rank",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "seven-houses",
+      "label": "The Seven Academy Houses",
+      "type": "institution",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "eldrian",
+      "label": "The Eldrian (the First-Born people)",
+      "type": "people",
+      "tier": "STAGING",
+      "sources": [
+        "book/legends-of-arcanea/I_THE_FIRST_DAWN.md"
+      ]
+    },
+    {
+      "id": "five-eldrians",
+      "label": "The Five Eldrians",
+      "type": "being-set",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/ELDRIANS_STAGING.md"
+      ]
+    },
+    {
+      "id": "conclave",
+      "label": "The Eldrian Conclave",
+      "type": "institution",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/ELDRIANS_STAGING.md"
+      ]
+    },
+    {
+      "id": "awakened",
+      "label": "The Awakened",
+      "type": "being-set",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "twelve-fields",
+      "label": "The Twelve consciousness-fields",
+      "type": "being-set",
+      "tier": "STAGING",
+      "sources": [
+        "book/legends-of-arcanea/VII_THE_ULTRAWORLD.md",
+        "book/legends-of-arcanea/THE_TWELVE_QUICK_REFERENCE.md"
+      ]
+    },
+    {
+      "id": "first-academy",
+      "label": "The First Academy (the Lost Academy)",
+      "type": "place",
+      "tier": "STAGING",
+      "sources": [
+        "book/legends-of-arcanea/IV_THE_LOST_ACADEMY.md"
+      ]
+    },
+    {
+      "id": "academies",
+      "label": "The Academies",
+      "type": "institution",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/STORY_ENGINE.md"
+      ]
+    },
+    {
+      "id": "starlight-corps",
+      "label": "Starlight Corps",
+      "type": "institution",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md",
+        ".arcanea/lore/STARLIGHT_CORPS_CODEX.md"
+      ]
+    },
+    {
+      "id": "gate-touched",
+      "label": "The Gate-Touched",
+      "type": "people",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md",
+        ".arcanea/lore/GATE_TOUCHED_UNDERGROUND.md"
+      ]
+    },
+    {
+      "id": "malachar",
+      "label": "Malachar",
+      "type": "antagonist",
+      "tier": "LOCKED",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ]
+    },
+    {
+      "id": "voice",
+      "label": "The Voice",
+      "type": "force",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/VOID_ASCENDANTS.md"
+      ]
+    },
+    {
+      "id": "void-ascendants",
+      "label": "The Void Ascendants",
+      "type": "faction",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/VOID_ASCENDANTS.md"
+      ]
+    },
+    {
+      "id": "thirteen",
+      "label": "The Thirteen",
+      "type": "being-set",
+      "tier": "STAGING",
+      "sources": [
+        "book/legends-of-arcanea/III_THE_GREAT_DARKNESS.md"
+      ]
+    },
+    {
+      "id": "unmarred",
+      "label": "The Unmarred",
+      "type": "faction",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/THE_UNMARRED.md"
+      ]
+    },
+    {
+      "id": "verithal",
+      "label": "Verithal, the Kingdom of Proof",
+      "type": "faction",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/KINGDOM_OF_PROOF.md"
+      ]
+    },
+    {
+      "id": "dimmed",
+      "label": "The Dimmed",
+      "type": "state",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/ARBOR_OF_FIRST_LIGHT.md"
+      ]
+    },
+    {
+      "id": "emberbearers",
+      "label": "The Emberbearers",
+      "type": "faction",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/ARBOR_OF_FIRST_LIGHT.md"
+      ]
+    },
+    {
+      "id": "stilling",
+      "label": "The Stilling (the Hush)",
+      "type": "event",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/KINGDOM_OF_PROOF.md"
+      ]
+    },
+    {
+      "id": "harmonic-cage",
+      "label": "The ten-frequency harmonic cage",
+      "type": "structure",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/STORY_ENGINE.md",
+        ".arcanea/lore/VOID_ASCENDANTS.md"
+      ]
+    },
+    {
+      "id": "collective-belief",
+      "label": "Collective belief in the Gates' justice",
+      "type": "force",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/STORY_ENGINE.md"
+      ]
+    },
+    {
+      "id": "godbeast-dungeons",
+      "label": "The Godbeast dungeons",
+      "type": "place",
+      "tier": "STAGING",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md",
+        "book/legends-of-arcanea/III_THE_GREAT_DARKNESS.md"
+      ]
+    },
+    {
+      "id": "gate-ledger",
+      "label": "The Gate payment ledger",
+      "type": "law",
+      "tier": "STAGING",
+      "sources": [
+        "docs/worldbuilding/patterns/MAGIC_MECHANISMS.md"
+      ]
+    },
+    {
+      "id": "exception-principle",
+      "label": "The exception principle",
+      "type": "law",
+      "tier": "PROPOSED"
+    },
+    {
+      "id": "law-open-hand",
+      "label": "The Open Hand (no working may set another will)",
+      "type": "law",
+      "tier": "PROPOSED"
+    },
+    {
+      "id": "doctrine-cadence",
+      "label": "The Cadence (the sovereign's doctrine)",
+      "type": "doctrine",
+      "tier": "PROPOSED"
+    },
+    {
+      "id": "the-evened",
+      "label": "The Evened (a state of will)",
+      "type": "state",
+      "tier": "PROPOSED"
+    },
+    {
+      "id": "the-binding",
+      "label": "The Binding (post-war partnership rite)",
+      "type": "event",
+      "tier": "PROPOSED"
+    },
+    {
+      "id": "fallow-houses",
+      "label": "The Fallow Houses",
+      "type": "faction",
+      "tier": "PROPOSED",
+      "sources": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "lumina",
+      "to": "nero",
+      "rel": "complements",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "el-void",
+      "to": "nero",
+      "rel": "aspect-of",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "el-spirit",
+      "to": "lumina",
+      "rel": "aspect-of",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "shadow",
+      "to": "el-void",
+      "rel": "corrupted-form-of",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "hungry-void",
+      "to": "nero",
+      "rel": "aspect-of",
+      "tier": "STAGING"
+    },
+    {
+      "from": "lumina",
+      "to": "the-arc",
+      "rel": "created",
+      "tier": "STAGING"
+    },
+    {
+      "from": "nero",
+      "to": "the-arc",
+      "rel": "created",
+      "tier": "STAGING"
+    },
+    {
+      "from": "lumina",
+      "to": "first-song",
+      "rel": "created",
+      "tier": "STAGING"
+    },
+    {
+      "from": "lumina",
+      "to": "second-song",
+      "rel": "created",
+      "tier": "STAGING"
+    },
+    {
+      "from": "lumina",
+      "to": "world-tree",
+      "rel": "created",
+      "tier": "STAGING"
+    },
+    {
+      "from": "nero",
+      "to": "world-tree",
+      "rel": "created",
+      "tier": "STAGING"
+    },
+    {
+      "from": "world-tree",
+      "to": "arbor",
+      "rel": "surfaces-as",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "arbor",
+      "to": "gleam",
+      "rel": "created",
+      "tier": "STAGING"
+    },
+    {
+      "from": "arbor",
+      "to": "luminary-reaches",
+      "rel": "contains",
+      "tier": "STAGING"
+    },
+    {
+      "from": "world-tree",
+      "to": "arcanea",
+      "rel": "contains",
+      "tier": "STAGING"
+    },
+    {
+      "from": "world-tree",
+      "to": "earth",
+      "rel": "contains",
+      "tier": "STAGING"
+    },
+    {
+      "from": "earth",
+      "to": "fracture-point",
+      "rel": "separated-from",
+      "tier": "STAGING"
+    },
+    {
+      "from": "arcanea",
+      "to": "fracture-point",
+      "rel": "separated-from",
+      "tier": "STAGING"
+    },
+    {
+      "from": "ultraworld",
+      "to": "earth",
+      "rel": "contains",
+      "tier": "STAGING"
+    },
+    {
+      "from": "ultraworld",
+      "to": "arcanea",
+      "rel": "contains",
+      "tier": "STAGING"
+    },
+    {
+      "from": "second-song",
+      "to": "exception-principle",
+      "rel": "expresses",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "first-song",
+      "to": "exception-principle",
+      "rel": "complements",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "gate-ledger",
+      "to": "exception-principle",
+      "rel": "expresses",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "law-open-hand",
+      "to": "exception-principle",
+      "rel": "expresses",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "law-open-hand",
+      "to": "shadow",
+      "rel": "powers",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "god-lyssandria",
+      "to": "beast-kaelith",
+      "rel": "bonded-to",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-leyla",
+      "to": "beast-veloura",
+      "rel": "bonded-to",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-draconia",
+      "to": "beast-draconis",
+      "rel": "bonded-to",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-maylinn",
+      "to": "beast-laeylinn",
+      "rel": "bonded-to",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-alera",
+      "to": "beast-otome",
+      "rel": "bonded-to",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-lyria",
+      "to": "beast-yumiko",
+      "rel": "bonded-to",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-aiyami",
+      "to": "beast-sol",
+      "rel": "bonded-to",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-elara",
+      "to": "beast-vaelith",
+      "rel": "bonded-to",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-ino",
+      "to": "beast-kyuro",
+      "rel": "bonded-to",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-shinkami",
+      "to": "beast-source",
+      "rel": "bonded-to",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-lyssandria",
+      "to": "gate-foundation",
+      "rel": "keeper-of",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-leyla",
+      "to": "gate-flow",
+      "rel": "keeper-of",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-draconia",
+      "to": "gate-fire",
+      "rel": "keeper-of",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-maylinn",
+      "to": "gate-heart",
+      "rel": "keeper-of",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-alera",
+      "to": "gate-voice",
+      "rel": "keeper-of",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-lyria",
+      "to": "gate-sight",
+      "rel": "keeper-of",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-aiyami",
+      "to": "gate-crown",
+      "rel": "keeper-of",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-elara",
+      "to": "gate-starweave",
+      "rel": "keeper-of",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-ino",
+      "to": "gate-unity",
+      "rel": "keeper-of",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "god-shinkami",
+      "to": "gate-source",
+      "rel": "keeper-of",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "five-eldrians",
+      "to": "conclave",
+      "rel": "members",
+      "tier": "STAGING"
+    },
+    {
+      "from": "lumina",
+      "to": "eldrian",
+      "rel": "created",
+      "tier": "STAGING"
+    },
+    {
+      "from": "lumina",
+      "to": "malachar",
+      "rel": "created",
+      "tier": "STAGING"
+    },
+    {
+      "from": "eldrian",
+      "to": "lumendell",
+      "rel": "contains",
+      "tier": "STAGING"
+    },
+    {
+      "from": "five-eldrians",
+      "to": "eldrian",
+      "rel": "complements",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "malachar",
+      "to": "first-academy",
+      "rel": "founded",
+      "tier": "STAGING"
+    },
+    {
+      "from": "malachar",
+      "to": "god-shinkami",
+      "rel": "rejected-by",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "malachar",
+      "to": "shadowfen",
+      "rel": "sealed-in",
+      "tier": "LOCKED"
+    },
+    {
+      "from": "malachar",
+      "to": "hungry-void",
+      "rel": "answers-to",
+      "tier": "STAGING"
+    },
+    {
+      "from": "malachar",
+      "to": "doctrine-cadence",
+      "rel": "wrote",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "malachar",
+      "to": "voice",
+      "rel": "speaks-through",
+      "tier": "STAGING"
+    },
+    {
+      "from": "malachar",
+      "to": "exception-principle",
+      "rel": "abolishes",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "malachar",
+      "to": "law-open-hand",
+      "rel": "cannot-perform",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "voice",
+      "to": "collective-belief",
+      "rel": "erodes",
+      "tier": "STAGING"
+    },
+    {
+      "from": "void-ascendants",
+      "to": "collective-belief",
+      "rel": "erodes",
+      "tier": "STAGING"
+    },
+    {
+      "from": "void-ascendants",
+      "to": "voice",
+      "rel": "answers-to",
+      "tier": "STAGING"
+    },
+    {
+      "from": "void-ascendants",
+      "to": "exception-principle",
+      "rel": "distributes",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "void-ascendants",
+      "to": "doctrine-cadence",
+      "rel": "answers-to",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "doctrine-cadence",
+      "to": "the-evened",
+      "rel": "powers",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "shadow",
+      "to": "the-evened",
+      "rel": "powers",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "thirteen",
+      "to": "malachar",
+      "rel": "answers-to",
+      "tier": "STAGING"
+    },
+    {
+      "from": "collective-belief",
+      "to": "harmonic-cage",
+      "rel": "powers",
+      "tier": "STAGING"
+    },
+    {
+      "from": "harmonic-cage",
+      "to": "shadowfen",
+      "rel": "contains",
+      "tier": "STAGING"
+    },
+    {
+      "from": "godbeast-dungeons",
+      "to": "harmonic-cage",
+      "rel": "powers",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "god-shinkami",
+      "to": "harmonic-cage",
+      "rel": "holds",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "beast-source",
+      "to": "harmonic-cage",
+      "rel": "holds",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "the-binding",
+      "to": "godbeast-dungeons",
+      "rel": "created",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "unmarred",
+      "to": "exception-principle",
+      "rel": "rejects",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "unmarred",
+      "to": "second-song",
+      "rel": "rejects",
+      "tier": "STAGING"
+    },
+    {
+      "from": "verithal",
+      "to": "first-song",
+      "rel": "honors",
+      "tier": "STAGING"
+    },
+    {
+      "from": "verithal",
+      "to": "exception-principle",
+      "rel": "earns",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "academies",
+      "to": "exception-principle",
+      "rel": "rations",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "arbor",
+      "to": "exception-principle",
+      "rel": "honors",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "gate-touched",
+      "to": "exception-principle",
+      "rel": "expresses",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "starlight-corps",
+      "to": "exception-principle",
+      "rel": "rations",
+      "tier": "PROPOSED"
+    },
+    {
+      "from": "stilling",
+      "to": "verithal",
+      "rel": "created",
+      "tier": "STAGING"
+    },
+    {
+      "from": "stilling",
+      "to": "vantara-march",
+      "rel": "contains",
+      "tier": "STAGING"
+    },
+    {
+      "from": "dimmed",
+      "to": "gleam",
+      "rel": "rejected-by",
+      "tier": "STAGING"
+    },
+    {
+      "from": "emberbearers",
+      "to": "dimmed",
+      "rel": "members",
+      "tier": "STAGING"
+    },
+    {
+      "from": "twelve-fields",
+      "to": "ultraworld",
+      "rel": "contains",
+      "tier": "STAGING"
+    },
+    {
+      "from": "academies",
+      "to": "seven-houses",
+      "rel": "contains",
+      "tier": "STAGING"
+    },
+    {
+      "from": "fallow-houses",
+      "to": "nero",
+      "rel": "honors",
+      "tier": "PROPOSED"
+    }
+  ]
+}

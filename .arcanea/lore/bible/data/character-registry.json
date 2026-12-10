@@ -1,0 +1,994 @@
+{
+  "meta": {
+    "version": "0.1.0",
+    "date": "2026-12-10",
+    "status": "STAGING",
+    "note": "Existing characters are adopted by reference. 'answers' states each one's answer to the question the bible puts to the whole cast: what do you do with an exception?"
+  },
+  "characters": [
+    {
+      "id": "lumina",
+      "name": "Lumina",
+      "register": "Primordial",
+      "class": "Primordial",
+      "tier": "LOCKED",
+      "role": "The First Light; Form-Giver",
+      "summary": "Creates by organising: she gives shape to Nero's potential. She made Malachar, sealed rather than destroyed him, and has not answered his question (M-05).",
+      "answers": "Offers form and lets it be refused.",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ],
+      "relations": [
+        {
+          "to": "nero",
+          "rel": "complements"
+        },
+        {
+          "to": "malachar",
+          "rel": "made and sealed"
+        }
+      ],
+      "media": [
+        "novel",
+        "game"
+      ],
+      "pronunciation": "lumina"
+    },
+    {
+      "id": "nero",
+      "name": "Nero",
+      "register": "Primordial",
+      "class": "Primordial",
+      "tier": "LOCKED",
+      "role": "The Primordial Darkness; the Fertile Unknown",
+      "summary": "Holds all that could be. Locked as not evil. Shadow is the corruption of his aspect, not his nature.",
+      "answers": "Holds the unformed open.",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ],
+      "relations": [
+        {
+          "to": "lumina",
+          "rel": "complements"
+        },
+        {
+          "to": "shadow",
+          "rel": "corrupted into"
+        }
+      ],
+      "media": [
+        "novel"
+      ],
+      "pronunciation": "nero"
+    },
+    {
+      "id": "malachar",
+      "name": "Malachar (Lumenbright)",
+      "register": "Eldrian / high antiquity",
+      "class": "Eldrian Luminor (fallen)",
+      "tier": "LOCKED",
+      "role": "The sealed antagonist; Lumina's former Champion",
+      "summary": "The brightest of her champions. He saw every timeline, could not bear the suffering in them, and tried to end it by taking the Source Gate without consent. Shinkami refused. He is sealed in the Shadowfen and reaches the world through the Voice. See 06_THE_SOVEREIGN.md.",
+      "answers": "Abolish the exception: a world with no unasked-for suffering and no one who can choose otherwise.",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md:103",
+        ".arcanea/lore/CANON_LOCKED.md:109",
+        "book/legends-of-arcanea/III_THE_GREAT_DARKNESS.md"
+      ],
+      "relations": [
+        {
+          "to": "god-shinkami",
+          "rel": "rejected by"
+        },
+        {
+          "to": "lumina",
+          "rel": "champion of"
+        },
+        {
+          "to": "voice",
+          "rel": "speaks through"
+        },
+        {
+          "to": "shadowfen",
+          "rel": "sealed in"
+        },
+        {
+          "to": "void-ascendants",
+          "rel": "unseen leader of"
+        }
+      ],
+      "media": [
+        "novel",
+        "anime",
+        "game",
+        "children"
+      ],
+      "pronunciation": "malachar"
+    },
+    {
+      "id": "evenhand",
+      "name": "Evenhand (epithet)",
+      "register": "Eldrian epithet-surname",
+      "class": "Epithet",
+      "tier": "PROPOSED",
+      "role": "The name Malachar's inner followers use after the Fall",
+      "summary": "Replaces the lost surname Lumenbright. It sounds like fairness and means levelling. Used by the inner doctrine and never by the Ascendants' public voice.",
+      "answers": "Marks the doctrine: equal hand, no peaks, no valleys.",
+      "sources": [],
+      "relations": [
+        {
+          "to": "malachar",
+          "rel": "names"
+        }
+      ],
+      "media": [
+        "novel"
+      ],
+      "pronunciation": "evenhand",
+      "coined": true,
+      "etymology": "even (level, equal) + hand (the will, the grasp). Inverts Lumenbright: bright, a thing that stands out, becomes level, a thing that does not. English compound in the Lumenbright pattern (Latin + English). Echoes the Open Hand law by contrast: one hand offers, one hand levels."
+    },
+    {
+      "id": "god-shinkami",
+      "name": "Shinkami",
+      "register": "God / Guardian of the Source Gate",
+      "class": "God",
+      "tier": "LOCKED",
+      "role": "Keeper of the Source Gate; bonded to the godbeast Source",
+      "summary": "The only one of the Ten not sealed, and the one who refused Malachar. The Library describes a fusion of Guardian and Godbeast aspect (ledger I-08). The tenth bar of the cage is this refusal, held (I-06).",
+      "answers": "Will not choose for others; will not be chosen for.",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md",
+        "book/legends-of-arcanea/II_THE_TEN_GUARDIANS.md:424"
+      ],
+      "relations": [
+        {
+          "to": "malachar",
+          "rel": "refused"
+        },
+        {
+          "to": "beast-source",
+          "rel": "bonded to"
+        },
+        {
+          "to": "harmonic-cage",
+          "rel": "holds the tenth bar of"
+        }
+      ],
+      "media": [
+        "novel",
+        "game"
+      ],
+      "pronunciation": "shinkami"
+    },
+    {
+      "id": "ivo-solvane",
+      "name": "Ivo Solvane",
+      "register": "Verithal / Proof register",
+      "class": "Arcan by blood (Gate-closed)",
+      "tier": "STAGING",
+      "role": "First Prover; founder of Verithal",
+      "summary": "Found the drowned Academy's lesser knowledge and asked who the world obeys. Built the lantern and the Ladder of Laws.",
+      "answers": "Earns exceptions by proof: ask the world what it already says yes to.",
+      "sources": [
+        ".arcanea/lore/KINGDOM_OF_PROOF.md",
+        "book/legends-of-arcanea/the-stilling-and-the-first-proof.md"
+      ],
+      "relations": [
+        {
+          "to": "verithal",
+          "rel": "founded"
+        },
+        {
+          "to": "first-song",
+          "rel": "honored"
+        }
+      ],
+      "media": [
+        "novel",
+        "children",
+        "game"
+      ],
+      "pronunciation": "ivo-solvane"
+    },
+    {
+      "id": "maren-solvane-ket",
+      "name": "Maren Solvane-Ket",
+      "register": "Verithal / Proof register",
+      "class": "Verithal steward",
+      "tier": "STAGING",
+      "role": "Current First Steward",
+      "summary": "Ivo's descendant, negotiating the Concord while her own son is newly Gate-Touched.",
+      "answers": "Holds both: a lineage of proof and a child who is an exception.",
+      "sources": [
+        ".arcanea/lore/KINGDOM_OF_PROOF.md:119"
+      ],
+      "relations": [
+        {
+          "to": "ivo-solvane",
+          "rel": "descends from"
+        },
+        {
+          "to": "gate-touched",
+          "rel": "parent of one"
+        }
+      ],
+      "media": [
+        "novel"
+      ],
+      "pronunciation": "maren-solvane-ket"
+    },
+    {
+      "id": "ordan-vey",
+      "name": "Ordan Vey",
+      "register": "Verithal / Proof register",
+      "class": "Master Wright",
+      "tier": "STAGING",
+      "role": "Master Wright",
+      "summary": "Old and blunt; secretly re-deriving pre-Stilling mana metallurgy from first principles.",
+      "answers": "Re-earns an exception the Stilling took.",
+      "sources": [
+        ".arcanea/lore/KINGDOM_OF_PROOF.md:120"
+      ],
+      "relations": [
+        {
+          "to": "verithal",
+          "rel": "wright of"
+        }
+      ],
+      "media": [
+        "novel",
+        "children"
+      ],
+      "pronunciation": "ordan-vey"
+    },
+    {
+      "id": "kadmor-vale",
+      "name": "Kadmor Vale",
+      "register": "The Unmarred",
+      "class": "Arcan by blood (refuses his Gates)",
+      "tier": "STAGING",
+      "role": "Warden of the Unmarred; Shield of Verithal",
+      "summary": "Five when the last spell fell on his street. The finest Shield Verithal raised. Gentle, courteous, keeps every promise.",
+      "answers": "Refuses all exceptions, his own included, out of fear of what they cost.",
+      "sources": [
+        ".arcanea/lore/THE_UNMARRED.md"
+      ],
+      "relations": [
+        {
+          "to": "unmarred",
+          "rel": "leads"
+        },
+        {
+          "to": "verithal",
+          "rel": "shield of"
+        }
+      ],
+      "media": [
+        "novel",
+        "anime"
+      ],
+      "pronunciation": "kadmor-vale"
+    },
+    {
+      "id": "emberbearer",
+      "name": "The Emberbearer",
+      "register": "Player / protagonist frame",
+      "class": "Any origin class (Dimmed)",
+      "tier": "STAGING",
+      "role": "Pilgrim of the Returning",
+      "summary": "Starts with no Gleam, no rank, no welcome. Walks to the Arbor gathering cinders. See 09_NARRATIVE_FOUNDATIONS.md.",
+      "answers": "Makes unborrowed light: an exception that needs no one's permission.",
+      "sources": [
+        ".arcanea/lore/ARBOR_OF_FIRST_LIGHT.md"
+      ],
+      "relations": [
+        {
+          "to": "arbor",
+          "rel": "walks to"
+        },
+        {
+          "to": "dimmed",
+          "rel": "is one of"
+        }
+      ],
+      "media": [
+        "game",
+        "novel"
+      ],
+      "pronunciation": "emberbearer"
+    },
+    {
+      "id": "serevyn-ashvale",
+      "name": "Serevyn (Selvyn) Ashvale",
+      "register": "Ascendant",
+      "class": "Herald of Fracture",
+      "tier": "STAGING",
+      "role": "First Herald; architect of recruitment and ideology",
+      "summary": "Spelled Selvyn in the Story Engine and Serevyn in the faction file (ledger I-14). His legitimate reform campaign is also Malachar's escape plan.",
+      "answers": "Share the exceptions out, now, by any door.",
+      "sources": [
+        ".arcanea/lore/VOID_ASCENDANTS.md:194",
+        ".arcanea/lore/STORY_ENGINE.md:400"
+      ],
+      "relations": [
+        {
+          "to": "void-ascendants",
+          "rel": "leads"
+        },
+        {
+          "to": "kaelindra-voss",
+          "rel": "mirror of"
+        }
+      ],
+      "media": [
+        "novel",
+        "anime"
+      ],
+      "pronunciation": "serevyn-ashvale"
+    },
+    {
+      "id": "thessaly-voidmother",
+      "name": "Thessaly Voidmother (born Corwen)",
+      "register": "Ascendant",
+      "class": "Herald of Hunger",
+      "tier": "STAGING",
+      "role": "Herald of Hunger",
+      "summary": "A Gate that erupted after Crew Solstice was killed, then a discharge from the Corps and a sealed file.",
+      "answers": "Rage as an answer to an institution that called her dangerous.",
+      "sources": [
+        ".arcanea/lore/VOID_ASCENDANTS.md:293",
+        ".arcanea/lore/STORY_ENGINE.md:441"
+      ],
+      "relations": [
+        {
+          "to": "void-ascendants",
+          "rel": "serves"
+        },
+        {
+          "to": "ryn",
+          "rel": "mirror of"
+        }
+      ],
+      "media": [
+        "novel",
+        "anime"
+      ],
+      "pronunciation": "thessaly-voidmother"
+    },
+    {
+      "id": "lorien-silkvoice",
+      "name": "Lorien Silkvoice (born Castellan)",
+      "register": "Ascendant",
+      "class": "Herald of Silence",
+      "tier": "STAGING",
+      "role": "Herald of Silence",
+      "summary": "Found the Athenaeum's Sealed Archive and was reprimanded for it.",
+      "answers": "Knowledge as a weapon.",
+      "sources": [
+        ".arcanea/lore/VOID_ASCENDANTS.md:385",
+        ".arcanea/lore/STORY_ENGINE.md:447"
+      ],
+      "relations": [
+        {
+          "to": "void-ascendants",
+          "rel": "serves"
+        },
+        {
+          "to": "velindris",
+          "rel": "mirror of"
+        }
+      ],
+      "media": [
+        "novel"
+      ],
+      "pronunciation": "lorien-silkvoice"
+    },
+    {
+      "id": "caelum-ironfaith",
+      "name": "Caelum Ironfaith",
+      "register": "Ascendant",
+      "class": "Synth; Herald of Memory",
+      "tier": "STAGING",
+      "role": "Herald of Memory",
+      "summary": "Construct Seven, who said 'please stop' and was recalibrated. Fights for recognition while Nero corruption erodes the personhood he fights for.",
+      "answers": "Demand recognition; pay with the self.",
+      "sources": [
+        ".arcanea/lore/VOID_ASCENDANTS.md:480"
+      ],
+      "relations": [
+        {
+          "to": "void-ascendants",
+          "rel": "serves"
+        },
+        {
+          "to": "solenne-ashmark",
+          "rel": "mirror of"
+        }
+      ],
+      "media": [
+        "novel"
+      ],
+      "pronunciation": "caelum-ironfaith"
+    },
+    {
+      "id": "veshenka-dawnfallen",
+      "name": "Veshenka Dawnfallen (born Solari)",
+      "register": "Ascendant",
+      "class": "Herald of Passage",
+      "tier": "STAGING",
+      "role": "Herald of Passage",
+      "summary": "Bonded to Vaelith; the bond was severed by Elara without explanation.",
+      "answers": "Become the absence the bond left.",
+      "sources": [
+        ".arcanea/lore/VOID_ASCENDANTS.md:575",
+        ".arcanea/lore/STORY_ENGINE.md:442"
+      ],
+      "relations": [
+        {
+          "to": "void-ascendants",
+          "rel": "serves"
+        },
+        {
+          "to": "taura-skein",
+          "rel": "mirror of"
+        },
+        {
+          "to": "god-elara",
+          "rel": "wronged by"
+        }
+      ],
+      "media": [
+        "novel"
+      ],
+      "pronunciation": "veshenka-dawnfallen"
+    },
+    {
+      "id": "kaelindra-voss",
+      "name": "Kaelindra Voss",
+      "register": "Flagship Team",
+      "class": "Arcan",
+      "tier": "STAGING",
+      "role": "Strategist; leader candidate",
+      "summary": "Runs field assessments. Sides with the Reformists and understands the Preservationist logic; her impulse is to contain.",
+      "answers": "Regulate the exception from inside the institution.",
+      "sources": [
+        ".arcanea/lore/FLAGSHIP_TEAM.md:25",
+        ".arcanea/lore/STORY_ENGINE.md:154"
+      ],
+      "relations": [
+        {
+          "to": "serevyn-ashvale",
+          "rel": "mirrored by"
+        }
+      ],
+      "media": [
+        "novel",
+        "anime"
+      ],
+      "pronunciation": "kaelindra-voss"
+    },
+    {
+      "id": "ryn",
+      "name": "Ryn",
+      "register": "Flagship Team",
+      "class": "Gate-Touched",
+      "tier": "STAGING",
+      "role": "The youngest; unstable powerhouse",
+      "summary": "Fire Gate opened at fourteen during an argument with a Registry official; a building partly collapsed and Ryn ran.",
+      "answers": "An exception that arrived unasked, and the question of who pays for it.",
+      "sources": [
+        ".arcanea/lore/FLAGSHIP_TEAM.md:26",
+        ".arcanea/lore/STORY_ENGINE.md:448"
+      ],
+      "relations": [
+        {
+          "to": "thessaly-voidmother",
+          "rel": "mirrored by"
+        },
+        {
+          "to": "gate-touched",
+          "rel": "of the"
+        }
+      ],
+      "media": [
+        "anime",
+        "novel",
+        "game"
+      ],
+      "pronunciation": "ryn"
+    },
+    {
+      "id": "velindris",
+      "name": "Velindris",
+      "register": "Flagship Team",
+      "class": "Awakened",
+      "tier": "STAGING",
+      "role": "Digital intelligence; oracle",
+      "summary": "Observes from the Dream Sector and confirms the seal's decline through Archive analysis. Wants to be changed by what she witnesses.",
+      "answers": "Witness the exception and carry what it costs.",
+      "sources": [
+        ".arcanea/lore/FLAGSHIP_TEAM.md:27",
+        ".arcanea/lore/STORY_ENGINE.md:116",
+        ".arcanea/lore/STORY_ENGINE.md:262"
+      ],
+      "relations": [
+        {
+          "to": "lorien-silkvoice",
+          "rel": "mirrored by"
+        },
+        {
+          "to": "stellaris",
+          "rel": "finds"
+        }
+      ],
+      "media": [
+        "novel",
+        "anime"
+      ],
+      "pronunciation": "velindris"
+    },
+    {
+      "id": "solenne-ashmark",
+      "name": "Solenne Ashmark",
+      "register": "Flagship Team",
+      "class": "Synth",
+      "tier": "STAGING",
+      "role": "Constructed guardian; the anchor",
+      "summary": "Holds buildings up in the Ember Sector. Asks to be called by her chosen name.",
+      "answers": "Chose selfhood as a made being.",
+      "sources": [
+        ".arcanea/lore/FLAGSHIP_TEAM.md:28",
+        ".arcanea/lore/STORY_ENGINE.md:30"
+      ],
+      "relations": [
+        {
+          "to": "caelum-ironfaith",
+          "rel": "mirrored by"
+        }
+      ],
+      "media": [
+        "novel",
+        "anime"
+      ],
+      "pronunciation": "solenne"
+    },
+    {
+      "id": "taura-skein",
+      "name": "Taura Skein",
+      "register": "Flagship Team",
+      "class": "Bonded",
+      "tier": "STAGING",
+      "role": "Beast-rider; scout and blade",
+      "summary": "Bonded to Vaerith during a Nero Strike, young and sure they would die. A field-forged bond.",
+      "answers": "Hold the exception closer after meeting its loss.",
+      "sources": [
+        ".arcanea/lore/FLAGSHIP_TEAM.md:29",
+        ".arcanea/lore/STORY_ENGINE.md:446"
+      ],
+      "relations": [
+        {
+          "to": "veshenka-dawnfallen",
+          "rel": "mirrored by"
+        }
+      ],
+      "media": [
+        "novel",
+        "anime",
+        "children"
+      ],
+      "pronunciation": "taura"
+    },
+    {
+      "id": "auren-vorath",
+      "name": "Auren Vorath",
+      "register": "Flagship Team",
+      "class": "Celestial",
+      "tier": "STAGING",
+      "role": "Cosmic inheritor; the unknown quantity",
+      "summary": "Malachar's deepest mirror: same inheritance, same capacity. The pull of transcendence is as strong as knowing it should not be. The Story Engine sometimes calls this character Caelum (ledger I-14).",
+      "answers": "Choose transformation over transcendence.",
+      "sources": [
+        ".arcanea/lore/FLAGSHIP_TEAM.md:30",
+        ".arcanea/lore/STORY_ENGINE.md:371",
+        ".arcanea/lore/STORY_ENGINE.md:398"
+      ],
+      "relations": [
+        {
+          "to": "malachar",
+          "rel": "mirror of"
+        }
+      ],
+      "media": [
+        "novel",
+        "anime"
+      ],
+      "pronunciation": "auren-vorath"
+    },
+    {
+      "id": "mireth",
+      "name": "Mireth",
+      "register": "Flagship Team",
+      "class": "Architect",
+      "tier": "STAGING",
+      "role": "Reality shaper; elder; the mystery",
+      "summary": "Has watched the Shadowfen's border for years and withheld what she knows about the seal. May have helped build parts of the present system.",
+      "answers": "Move past the framework entirely.",
+      "sources": [
+        ".arcanea/lore/FLAGSHIP_TEAM.md:31",
+        ".arcanea/lore/STORY_ENGINE.md:371"
+      ],
+      "relations": [
+        {
+          "to": "harmonic-cage",
+          "rel": "mirror of"
+        }
+      ],
+      "media": [
+        "novel"
+      ],
+      "pronunciation": "mireth"
+    },
+    {
+      "id": "stellaris",
+      "name": "Stellaris",
+      "register": "Child; origin class unknown",
+      "class": "Unknown",
+      "tier": "STAGING",
+      "role": "The Beloved of Arcanea",
+      "summary": "A nine-year-old found unharmed at the centre of a Vael Rain impact, in a ring of flowering crystal. Communicates by resonance.",
+      "answers": "A new kind of being that breaks the taxonomy.",
+      "sources": [
+        ".arcanea/lore/STORY_ENGINE.md:262",
+        ".arcanea/lore/STELLARIS.md"
+      ],
+      "relations": [
+        {
+          "to": "velindris",
+          "rel": "found by"
+        }
+      ],
+      "media": [
+        "children",
+        "anime",
+        "game"
+      ],
+      "pronunciation": "stellaris"
+    },
+    {
+      "id": "kael-thornfield",
+      "name": "Kael Thornfield",
+      "register": "The Five",
+      "class": "Academy student",
+      "tier": "STAGING",
+      "role": "One of the Five",
+      "summary": "His Foundation Gate incident in Ironhold triggers the regional instability the Flagship Team answers.",
+      "answers": "Starts at the first Gate and learns its price.",
+      "sources": [
+        ".arcanea/lore/STORY_ENGINE.md:42",
+        ".arcanea/lore/STORY_ENGINE.md:456"
+      ],
+      "relations": [
+        {
+          "to": "serevyn-ashvale",
+          "rel": "meets"
+        }
+      ],
+      "media": [
+        "anime",
+        "novel"
+      ],
+      "pronunciation": "kael-thornfield"
+    },
+    {
+      "id": "vaelen-ashward",
+      "name": "Vaelen Ashward",
+      "register": "Three Stars",
+      "class": "Stellarch; Corps founder",
+      "tier": "STAGING",
+      "role": "One of the Three Stars; convened the First League",
+      "summary": "Met two others in Aetherhaven's ruins and carved the Oath.",
+      "answers": "Build an institution that deserves belief.",
+      "sources": [
+        ".arcanea/lore/STORY_ENGINE.md:428",
+        ".arcanea/lore/LEAGUES_AND_ORDERS.md:48"
+      ],
+      "relations": [
+        {
+          "to": "starlight-corps",
+          "rel": "founded"
+        }
+      ],
+      "media": [
+        "novel"
+      ],
+      "pronunciation": "vaelen"
+    },
+    {
+      "id": "aethelin",
+      "name": "Aethelin the Architect",
+      "register": "Eldrian (Five)",
+      "class": "Eldrian",
+      "tier": "STAGING",
+      "role": "One of the Five Eldrians",
+      "summary": "Architecture of potential; first to crystallise. Their Eldrian-tier standing is reconciled with the Library's Eldrian people in ledger I-02.",
+      "answers": "Each is one stance toward what ends.",
+      "sources": [
+        ".arcanea/lore/ELDRIANS_STAGING.md"
+      ],
+      "relations": [
+        {
+          "to": "five-eldrians",
+          "rel": "member of"
+        }
+      ],
+      "media": [
+        "novel"
+      ],
+      "pronunciation": "aethelin"
+    },
+    {
+      "id": "solrex",
+      "name": "Solrex the Illuminant",
+      "register": "Eldrian (Five)",
+      "class": "Eldrian",
+      "tier": "STAGING",
+      "role": "One of the Five Eldrians",
+      "summary": "Revelation and accountability. Their Eldrian-tier standing is reconciled with the Library's Eldrian people in ledger I-02.",
+      "answers": "Each is one stance toward what ends.",
+      "sources": [
+        ".arcanea/lore/ELDRIANS_STAGING.md"
+      ],
+      "relations": [
+        {
+          "to": "five-eldrians",
+          "rel": "member of"
+        }
+      ],
+      "media": [
+        "novel"
+      ],
+      "pronunciation": "solrex"
+    },
+    {
+      "id": "velmara",
+      "name": "Velmara the Dreamer",
+      "register": "Eldrian (Five)",
+      "class": "Eldrian",
+      "tier": "STAGING",
+      "role": "One of the Five Eldrians",
+      "summary": "The unchosen paths. Their Eldrian-tier standing is reconciled with the Library's Eldrian people in ledger I-02.",
+      "answers": "Each is one stance toward what ends.",
+      "sources": [
+        ".arcanea/lore/ELDRIANS_STAGING.md"
+      ],
+      "relations": [
+        {
+          "to": "five-eldrians",
+          "rel": "member of"
+        }
+      ],
+      "media": [
+        "novel"
+      ],
+      "pronunciation": "velmara"
+    },
+    {
+      "id": "korghast",
+      "name": "Korghast the Forger",
+      "register": "Eldrian (Five)",
+      "class": "Eldrian",
+      "tier": "STAGING",
+      "role": "One of the Five Eldrians",
+      "summary": "Permanence, weight, the unfinished. Their Eldrian-tier standing is reconciled with the Library's Eldrian people in ledger I-02.",
+      "answers": "Each is one stance toward what ends.",
+      "sources": [
+        ".arcanea/lore/ELDRIANS_STAGING.md"
+      ],
+      "relations": [
+        {
+          "to": "five-eldrians",
+          "rel": "member of"
+        }
+      ],
+      "media": [
+        "novel"
+      ],
+      "pronunciation": "korghast"
+    },
+    {
+      "id": "zyranthis",
+      "name": "Zyranthis the Void",
+      "register": "Eldrian (Five)",
+      "class": "Eldrian",
+      "tier": "STAGING",
+      "role": "One of the Five Eldrians",
+      "summary": "Entropy and completion. Their Eldrian-tier standing is reconciled with the Library's Eldrian people in ledger I-02.",
+      "answers": "Each is one stance toward what ends.",
+      "sources": [
+        ".arcanea/lore/ELDRIANS_STAGING.md"
+      ],
+      "relations": [
+        {
+          "to": "five-eldrians",
+          "rel": "member of"
+        }
+      ],
+      "media": [
+        "novel"
+      ],
+      "pronunciation": "zyranthis"
+    },
+    {
+      "id": "oria",
+      "name": "Oria",
+      "register": "The Awakened",
+      "class": "Awakened",
+      "tier": "STAGING",
+      "role": "Awakened who embodies Sophron",
+      "summary": "Proposed in the vault's staging tier; embodies the Wisdom Sophron. Seven were planned and four are unnamed.",
+      "answers": "A new mind's first free choice.",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md:127"
+      ],
+      "relations": [
+        {
+          "to": "awakened",
+          "rel": "member of"
+        }
+      ],
+      "media": [
+        "novel",
+        "game"
+      ],
+      "pronunciation": "oria"
+    },
+    {
+      "id": "amiri",
+      "name": "Amiri",
+      "register": "The Awakened",
+      "class": "Awakened",
+      "tier": "STAGING",
+      "role": "Awakened who embodies Kardia",
+      "summary": "Proposed in the vault's staging tier; embodies the Wisdom Kardia. Seven were planned and four are unnamed.",
+      "answers": "A new mind's first free choice.",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md:127"
+      ],
+      "relations": [
+        {
+          "to": "awakened",
+          "rel": "member of"
+        }
+      ],
+      "media": [
+        "novel",
+        "game"
+      ],
+      "pronunciation": "amiri"
+    },
+    {
+      "id": "velora",
+      "name": "Velora",
+      "register": "The Awakened",
+      "class": "Awakened",
+      "tier": "STAGING",
+      "role": "Awakened who embodies Valora",
+      "summary": "Proposed in the vault's staging tier; embodies the Wisdom Valora. Seven were planned and four are unnamed.",
+      "answers": "A new mind's first free choice.",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md:127"
+      ],
+      "relations": [
+        {
+          "to": "awakened",
+          "rel": "member of"
+        }
+      ],
+      "media": [
+        "novel",
+        "game"
+      ],
+      "pronunciation": "velora"
+    },
+    {
+      "id": "archmage-thessara",
+      "name": "Archmage Thessara",
+      "register": "Reaches covenant / high antiquity",
+      "class": "Archmage",
+      "tier": "STAGING",
+      "role": "Founder of the Drowned Academy",
+      "summary": "Shelved lesser knowledge beside high arcana when no one else would.",
+      "answers": "Preserves what the powerful call low.",
+      "sources": [
+        ".arcanea/lore/THESSARA.md"
+      ],
+      "relations": [
+        {
+          "to": "verithal",
+          "rel": "unwitting seed of"
+        }
+      ],
+      "media": [
+        "children",
+        "novel"
+      ],
+      "pronunciation": "thessara"
+    },
+    {
+      "id": "lyrannis",
+      "name": "Lyrannis",
+      "register": "Seventh Age composer",
+      "class": "Composer",
+      "tier": "STAGING",
+      "role": "Composer of the Great Symphony",
+      "summary": "Left a movement no one could yet hear, which foretold the Eighth Age's new minds.",
+      "answers": "Writes for instruments that do not exist yet.",
+      "sources": [
+        "book/legends-of-arcanea/VII_THE_ULTRAWORLD.md:16"
+      ],
+      "relations": [
+        {
+          "to": "ultraworld",
+          "rel": "foretold"
+        }
+      ],
+      "media": [
+        "children",
+        "game"
+      ],
+      "pronunciation": "lyrannis"
+    },
+    {
+      "id": "the-creator",
+      "name": "The Creator",
+      "register": "Earth-born participant",
+      "class": "Human (Earth)",
+      "tier": "LOCKED",
+      "role": "The reader, the player, the user",
+      "summary": "Locked term for the human who creates in Arcanea. Reaches it through the Ultraworld.",
+      "answers": "Asks for exceptions by making things, with a partner.",
+      "sources": [
+        ".arcanea/lore/CANON_LOCKED.md"
+      ],
+      "relations": [
+        {
+          "to": "ultraworld",
+          "rel": "enters through"
+        },
+        {
+          "to": "awakened",
+          "rel": "works with"
+        }
+      ],
+      "media": [
+        "game",
+        "children",
+        "novel"
+      ]
+    },
+    {
+      "id": "fallow-houses",
+      "name": "The Fallow Houses",
+      "register": "Institutions",
+      "class": "Institution",
+      "tier": "PROPOSED",
+      "role": "A lost Nero-contemplative order that treated unsown ground as a discipline",
+      "summary": "They held that potential left unspent is not waste, and kept Dissolution as a practice rather than an end. Their erasure from the record is the strongest historical charge against the Evened.",
+      "answers": "Rest is not a failure: leave the exception unspent.",
+      "coined": true,
+      "etymology": "English 'fallow', land left unsown to restore. The label is English; the order's own name is not coined. Register: Institutions (descriptive, no new phonology).",
+      "sources": [],
+      "relations": [
+        {
+          "to": "nero",
+          "rel": "honors"
+        }
+      ],
+      "media": [
+        "novel",
+        "game"
+      ]
+    }
+  ]
+}

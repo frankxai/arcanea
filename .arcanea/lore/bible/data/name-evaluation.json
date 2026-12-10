@@ -1,0 +1,117 @@
+{
+  "meta": {
+    "version": "0.1.0",
+    "date": "2026-12-10",
+    "status": "STAGING",
+    "dimensions": {
+      "P": "Phonetics: carries in speech, stress falls once, no mumble",
+      "C": "Collision: distance from locked names and the corpus; sound as well as spelling",
+      "D": "Dialogue: can be said in anger, in a whisper, in a counting rhyme",
+      "M": "Music: sets to a melody; stress and vowels give a motif",
+      "K": "Cultural: unintended associations in real languages",
+      "I": "IP: preliminary search-engine screen against active works",
+      "E": "Etymology: a defensible, writable meaning",
+      "S": "Story: fits a sovereign who is formidable, not cartoonish"
+    },
+    "bands": "Total over 40. 32 or more: adopt. 26 to 31: conditional. 25 or below: reject. A score of 1 on C or I is a hard gate and rejects regardless of total.",
+    "limits": "The IP column is a search-engine screen, not legal clearance. Zero web results is weak negative evidence. Scores are the drafter's judgment, labelled as such; they are not a clearance and the Creator decides."
+  },
+  "candidates": [
+    {
+      "name": "Malachar",
+      "kind": "baseline",
+      "supplied": false,
+      "scores": { "P": 5, "C": 3, "D": 5, "M": 5, "K": 3, "I": 3, "E": 5, "S": 4 },
+      "etymology": "Locked name. No etymology recorded in the vault.",
+      "ipScreen": "Scattered fan and indie use; no major owner on the first page. Not cleared.",
+      "note": "Locked. Appears in about 169 files. Baseline for comparison only."
+    },
+    {
+      "name": "Vaelor",
+      "kind": "candidate",
+      "supplied": true,
+      "scores": { "P": 3, "C": 1, "D": 3, "M": 3, "K": 2, "I": 2, "E": 2, "S": 1 },
+      "etymology": "Supplied by the Creator; no etymology recorded.",
+      "ipScreen": "Used by multiple fantasy characters, including a fan-fiction character in a major franchise setting; a game uses the related Vaelorys.",
+      "note": "Edit distance 2 from the locked Wisdom Valora, which the registry rule forbids. Consonant skeleton identical to Veloura. The Vael- prefix family has 9 corpus members."
+    },
+    {
+      "name": "Navor",
+      "kind": "candidate",
+      "supplied": true,
+      "scores": { "P": 3, "C": 1, "D": 3, "M": 3, "K": 2, "I": 2, "E": 2, "S": 2 },
+      "etymology": "Supplied by the Creator; no etymology recorded.",
+      "ipScreen": "A character called King Navor appears in a published fantasy series.",
+      "note": "Spelled differently from Nero (edit distance 3) but the consonant skeleton is one step from Nero's. Said aloud it reads as a Nero echo, which muddles the antagonist's whole relation to Nero."
+    },
+    {
+      "name": "Avarn",
+      "kind": "candidate",
+      "supplied": true,
+      "scores": { "P": 3, "C": 3, "D": 2, "M": 2, "K": 2, "I": 1, "E": 2, "S": 1 },
+      "etymology": "Supplied by the Creator; no etymology recorded.",
+      "ipScreen": "Avarn is an active open-world fantasy RPG brand with its own domain.",
+      "note": "Fails the IP gate. Also reads as Avernus, Avars and avarice, and rhymes with barn."
+    },
+    {
+      "name": "Anmorach",
+      "kind": "original",
+      "supplied": false,
+      "scores": { "P": 5, "C": 5, "D": 4, "M": 4, "K": 3, "I": 4, "E": 5, "S": 4 },
+      "etymology": "an, 'one' + mor, 'measure' + -ach, 'holder' (Eldrian register, invented here). 'The holder of the one measure.'",
+      "ipScreen": "Zero web results for the exact string. Weak negative evidence only.",
+      "note": "Best original. Use as a throne-name only if the Creator wants an antiquity-register name beside Malachar."
+    },
+    {
+      "name": "Esmarach",
+      "kind": "original",
+      "supplied": false,
+      "scores": { "P": 4, "C": 5, "D": 3, "M": 4, "K": 3, "I": 4, "E": 4, "S": 2 },
+      "etymology": "es, 'level' + mar, 'sea' + -ach, 'holder' (Eldrian register, invented here). 'The holder of the level sea.'",
+      "ipScreen": "Zero web results for the exact string. Weak negative evidence only.",
+      "note": "Conditional. Shares the -ach suffix with Anmorach; one of the two, not both."
+    },
+    {
+      "name": "Halmorar",
+      "kind": "original",
+      "supplied": false,
+      "scores": { "P": 3, "C": 5, "D": 3, "M": 3, "K": 3, "I": 4, "E": 4, "S": 3 },
+      "etymology": "hal, 'whole' + mor, 'measure' + -ar, 'one who does' (Eldrian register, invented here). 'Maker of the whole measure.'",
+      "ipScreen": "Zero web results for the exact string. Weak negative evidence only.",
+      "note": "Conditional. Three open vowels in a row make it hard to spit in anger."
+    },
+    {
+      "name": "Imarhal",
+      "kind": "original",
+      "supplied": false,
+      "scores": { "P": 2, "C": 5, "D": 2, "M": 3, "K": 3, "I": 4, "E": 3, "S": 2 },
+      "etymology": "i, 'unbroken' + mar, 'sea' + -hal, 'whole' (Eldrian register, invented here).",
+      "ipScreen": "Not separately screened beyond the corpus.",
+      "note": "Worked failure. Read aloud it comes out as 'I'm Arhal', a sentence."
+    },
+    {
+      "name": "Voranthal",
+      "kind": "original",
+      "supplied": false,
+      "scores": { "P": 4, "C": 3, "D": 3, "M": 3, "K": 2, "I": 1, "E": 3, "S": 4 },
+      "etymology": "vor, 'turn' + anth, 'flower' + -al, 'of' (invented here). 'Of the turning flower.'",
+      "ipScreen": "An active Turkish series title; appears in generic elf-name lists.",
+      "note": "Fails the IP gate. Also echoes Vorath, the surname of Auren Vorath, who is Malachar's mirror."
+    },
+    {
+      "name": "Evenhand",
+      "kind": "epithet",
+      "supplied": false,
+      "scores": { "P": 5, "C": 5, "D": 5, "M": 4, "K": 4, "I": 4, "E": 5, "S": 4 },
+      "etymology": "English 'even' + 'hand'. 'The equal hand.' Sounds like fairness; means levelling.",
+      "ipScreen": "Not web-screened. An English compound; common-use risk only.",
+      "note": "Recommended. It touches no locked name, rhymes with nothing in the corpus, and can be said by a child in a counting rhyme."
+    }
+  ],
+  "recommendation": {
+    "primary": "Keep Malachar and add the epithet Evenhand (zero canon touch).",
+    "second": "If a second antiquity-register throne-name is wanted, use Anmorach.",
+    "rename": "A full rename of Malachar needs /lock-decision; it appears in about 169 files.",
+    "rejected": ["Vaelor", "Navor", "Avarn", "Voranthal", "Imarhal"]
+  }
+}
