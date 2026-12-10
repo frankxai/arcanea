@@ -37,8 +37,8 @@ Every principal answers it with their life. The sovereign's answer is *abolish i
 | Auren and the sovereign | Mirror and original | Same inheritance, opposite choice at the same Gate |
 | Velindris and Veshenka | Two who lost a bond | One witnesses it, the other became it |
 | Solenne and Caelum | Two made beings, two paths | One was named by choice; one was recalibrated and fights for the name |
-| Kaelindra and Serevyn | Institution and insurgency | Their reform campaigns look identical until one of them stops |
-| Taura and Vaerith | A field-forged bond | The first godbeast bond the Library never staged |
+| Kaelindra and Selvyn | Institution and insurgency | Their reform campaigns look identical until one of them stops |
+| Taura and Vaerith | A field-forged bond | A lesser-beast bond; Vaerith is "not of the Ten" (`FLAGSHIP_TEAM.md:988`) |
 | Stellaris and everyone | The exception no one asked for | The cast defines itself by how it treats the child |
 
 **Rule of reversal.** Every antagonist-adjacent pair is built so that either can be right about the other.
@@ -46,7 +46,7 @@ Every principal answers it with their life. The sovereign's answer is *abolish i
 ## 3. Callouts: continuity
 
 - **Auren and Caelum.** The Story Engine sometimes calls this character Caelum (`STORY_ENGINE.md:371`), and the Ascendants' Herald of Memory is Caelum Ironfaith. The registry follows the faction file: Auren is the Celestial, Caelum is the Synth Herald. Ledger I-14 proposes the correction.
-- **Serevyn and Selvyn.** One person, two spellings. Ledger I-14.
+- **Selvyn and Selvyn.** One person, two spellings; the bible keeps Selvyn. Ledger I-14.
 - **Vaelen Ashward** is one of the Three Stars, and the Vael- prefix family is crowded (ledger I-14 and `07_NAME_EVALUATION.md`). No new Vael- name is added.
 
 ## 4. Where each medium puts them

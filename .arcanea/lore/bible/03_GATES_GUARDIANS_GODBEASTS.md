@@ -49,13 +49,13 @@ Every bond has a fault line (`00_EDITORIAL_CONSTITUTION.md`, rule 5). These are 
 
 The ladder reads as a sequence in which each Gate asks for what the last one gave. Foundation makes a place to stand. Flow gives movement from it. Fire gives the will to move. Heart gives a reason to will it. Voice says the reason. Sight sees whether it is true. Crown lets go of the one who saw. Starweave lets that one be several. Unity joins the several. Source refuses what could be done. This is a reading, not a rule, and any single Gate can be opened out of order, which is how the Gate-Touched arrive.
 
-Lumina is not a Guardian and keeps no Gate. She sealed Malachar with the Archangels, the Guardians and the greatest of the Eldrian Luminors (`III_THE_GREAT_DARKNESS.md`).
+Lumina is not a Guardian and keeps no Gate. She sealed Malachar with the Guardians, the greatest of the Eldrian Luminors and, in Library III's telling, the Archangels (`III_THE_GREAT_DARKNESS.md:230`; ledger I-10 proposes in-world replacements).
 
 **Shinkami's category (I-08).** The vault has two locked entries: Shinkami as God, and Source as Godbeast. Library II describes "the only being who achieved complete fusion with their Godbeast aspect" (`II_THE_TEN_GUARDIANS.md:424`). Library III calls Shinkami "the tenth and greatest Godbeast" (`III_THE_GREAT_DARKNESS.md:74`). **PROPOSED:** Shinkami and Source are one being under two locked names. The God is the identity and the Godbeast is the aspect fused into it. Library III's wording is a narrator's shorthand and is left in place.
 
 ## 4. The Gods and the sovereign
 
-Malachar opened nine Gates in twenty-three years (`STORY_ENGINE.md:424`). Each opening was witnessed by its Guardian. A witness is a resonance record, and the Gate carries it (`MAGIC_MECHANISMS.md` section 4.3).
+Malachar opened nine Gates in twenty-three years (`STORY_ENGINE.md:424`) and the tenth on credit (ledger I-03). Each opening was witnessed by its Guardian. A witness is a resonance record, and the Gate carries it (`MAGIC_MECHANISMS.md` section 4.3).
 
 **PROPOSED.** Nine records of Malachar's payments still sit in nine Gates. Each is a testimony to a man who paid every price until the tenth. A Gate-reader can read his payments the way an Academy reads an opening. This is a source of fragment-lore that no character has to be told, and no Guardian has to speak for.
 
@@ -68,6 +68,8 @@ The staged accounts give three facts that have not been put together:
 - Shinkami "cannot be sealed. The others were sealed in dungeons" (`II_THE_TEN_GUARDIANS.md:428`).
 
 **PROPOSED — the cage reading (I-06).** The cage has ten bars. Nine are the sealed pairs. A Godbeast dungeon is where a bar stands. The tenth frequency, 1111, is held by no one's imprisonment. It is held by Shinkami's standing refusal, the same refusal Malachar met at the Source Gate. The seal that holds him is that *no*, kept for three thousand years and powered by the belief of everyone who thinks the refusal was just.
+
+**The unsealed exception.** `VOID_ASCENDANTS.md:606-608` has Vaelith awake and bonded to a mortal in the Eighth Age, recalled by Elara. Under this reading that pair is a bar that opened, which is part of why the cage is failing (M-02). Library IV says the Ten "chose to remain, sealing themselves" (`IV_THE_LOST_ACADEMY.md:82`). The bible does not choose between chosen and imposed sealing (ledger I-19).
 
 This explains four things:
 

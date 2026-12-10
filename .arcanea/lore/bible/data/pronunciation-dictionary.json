@@ -1,871 +1,871 @@
 {
- "meta": {
-  "version": "0.1.0",
-  "date": "2026-12-10",
-  "status": "STAGING"
- },
- "conventions": [
-  "Every reading here is a proposed default. CANON_LOCKED.md records no pronunciations; the Creator's ear decides, and a confirmed reading is logged in the STAGING LOG of this file's data source.",
-  "Capitals in the respelling mark the stressed syllable. The stress column gives that syllable's number.",
-  "ae and ey are read as the vowel in 'day' (Kaelith, Vaelith, Laeylinn).",
-  "A final ch in the Eldrian register has two readings: the spoken default is /k/; the liturgical reading is /x/, as in Bach. Voice tools use the /k/ spelling.",
-  "y is a consonant before a vowel (Yumiko, Aiyami) and a vowel elsewhere (Lyria, Lyssandria).",
-  "Gate frequencies are fictional constants of Arcanea. Nothing in this dictionary or the bible makes an acoustic or therapeutic claim about real-world frequencies.",
-  "The respelling and the Voice-tool spelling are for the Creator's own voice and music work; the IPA is the reference."
- ],
- "entries": [
-  {
-   "key": "lumina",
-   "term": "Lumina",
-   "ipa": "/ˈluːmɪnə/",
-   "respell": "LOO-mih-nah",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "nero",
-   "term": "Nero",
-   "ipa": "/ˈnɛroʊ/",
-   "respell": "NEH-roh",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default",
-   "notes": "Open first vowel keeps the Primordial apart from the Roman emperor's /ˈnɪəroʊ/."
-  },
-  {
-   "key": "arcanea",
-   "term": "Arcanea",
-   "ipa": "/ɑːrˈkeɪniə/",
-   "respell": "ar-KAY-nee-ah",
-   "syllables": 4,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "eldrian",
-   "term": "Eldrian",
-   "ipa": "/ˈɛldriən/",
-   "respell": "EL-dree-an",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "lumendell",
-   "term": "Lúmendell",
-   "ipa": "/ˈluːmɛndɛl/",
-   "respell": "LOO-men-del",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "malachar",
-   "term": "Malachar",
-   "ipa": "/ˈmæləkɑːr/",
-   "respell": "MAL-ah-kar",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default",
-   "notes": "Liturgical Eldrian reading ends /-xɑːr/ (as in Bach). Spoken default is /k/.",
-   "tts": "MAL-uh-kar"
-  },
-  {
-   "key": "lumenbright",
-   "term": "Lumenbright",
-   "ipa": "/ˈluːmənbraɪt/",
-   "respell": "LOO-men-bright",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "shinkami",
-   "term": "Shinkami",
-   "ipa": "/ʃɪnˈkɑːmi/",
-   "respell": "shin-KAH-mee",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "lyssandria",
-   "term": "Lyssandria",
-   "ipa": "/lɪˈsændriə/",
-   "respell": "lih-SAN-dree-ah",
-   "syllables": 4,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "leyla",
-   "term": "Leyla",
-   "ipa": "/ˈleɪlə/",
-   "respell": "LAY-lah",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "draconia",
-   "term": "Draconia",
-   "ipa": "/drəˈkoʊniə/",
-   "respell": "drah-KOH-nee-ah",
-   "syllables": 4,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "maylinn",
-   "term": "Maylinn",
-   "ipa": "/ˈmeɪlɪn/",
-   "respell": "MAY-lin",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default",
-   "notes": "Rhymes with Laeylinn on purpose: a bonded pair that echo."
-  },
-  {
-   "key": "alera",
-   "term": "Alera",
-   "ipa": "/əˈlɛrə/",
-   "respell": "ah-LEH-rah",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "lyria",
-   "term": "Lyria",
-   "ipa": "/ˈlɪəriə/",
-   "respell": "LEER-ee-ah",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "aiyami",
-   "term": "Aiyami",
-   "ipa": "/aɪˈjɑːmi/",
-   "respell": "eye-YAH-mee",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "elara",
-   "term": "Elara",
-   "ipa": "/ɛˈlɑːrə/",
-   "respell": "eh-LAH-rah",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "ino",
-   "term": "Ino",
-   "ipa": "/ˈiːnoʊ/",
-   "respell": "EE-noh",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "kaelith",
-   "term": "Kaelith",
-   "ipa": "/ˈkeɪlɪθ/",
-   "respell": "KAY-lith",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "veloura",
-   "term": "Veloura",
-   "ipa": "/vəˈlʊərə/",
-   "respell": "veh-LOOR-ah",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "draconis",
-   "term": "Draconis",
-   "ipa": "/drəˈkoʊnɪs/",
-   "respell": "drah-KOH-nis",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "laeylinn",
-   "term": "Laeylinn",
-   "ipa": "/ˈleɪlɪn/",
-   "respell": "LAY-lin",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "otome",
-   "term": "Otome",
-   "ipa": "/oʊˈtoʊmeɪ/",
-   "respell": "oh-TOH-meh",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "yumiko",
-   "term": "Yumiko",
-   "ipa": "/juːˈmiːkoʊ/",
-   "respell": "yoo-MEE-koh",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "sol",
-   "term": "Sol",
-   "ipa": "/soʊl/",
-   "respell": "SOHL",
-   "syllables": 1,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "vaelith",
-   "term": "Vaelith",
-   "ipa": "/ˈveɪlɪθ/",
-   "respell": "VAY-lith",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "kyuro",
-   "term": "Kyuro",
-   "ipa": "/ˈkjuːroʊ/",
-   "respell": "KYOO-roh",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "source",
-   "term": "Source",
-   "ipa": "/sɔːrs/",
-   "respell": "SORSS",
-   "syllables": 1,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "sophron",
-   "term": "Sophron",
-   "ipa": "/ˈsoʊfrɒn/",
-   "respell": "SOH-fron",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "kardia",
-   "term": "Kardia",
-   "ipa": "/ˈkɑːrdiə/",
-   "respell": "KAR-dee-ah",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "valora",
-   "term": "Valora",
-   "ipa": "/vəˈlɔːrə/",
-   "respell": "vah-LOR-ah",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "eudaira",
-   "term": "Eudaira",
-   "ipa": "/juːˈdeɪrə/",
-   "respell": "yoo-DAY-rah",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "orakis",
-   "term": "Orakis",
-   "ipa": "/ˈɔːrəkɪs/",
-   "respell": "OR-ah-kis",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "poiesis",
-   "term": "Poiesis",
-   "ipa": "/pɔɪˈiːsɪs/",
-   "respell": "poy-EE-sis",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "enduran",
-   "term": "Enduran",
-   "ipa": "/ɛnˈdʊrən/",
-   "respell": "en-DOOR-an",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "verithal",
-   "term": "Verithal",
-   "ipa": "/ˈvɛrɪθɑːl/",
-   "respell": "VEH-rih-thal",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "solvane",
-   "term": "Solvane",
-   "ipa": "/ˈsɒlveɪn/",
-   "respell": "SOL-vane",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "vantara",
-   "term": "Vantara",
-   "ipa": "/vænˈtɑːrə/",
-   "respell": "van-TAR-ah",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "thessara",
-   "term": "Thessara",
-   "ipa": "/θɛˈsɑːrə/",
-   "respell": "theh-SAR-ah",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default",
-   "notes": "Reserved name; see THESSARA.md. Not a godbeast."
-  },
-  {
-   "key": "shadowfen",
-   "term": "Shadowfen",
-   "ipa": "/ˈʃædoʊfɛn/",
-   "respell": "SHAD-oh-fen",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "unmarred",
-   "term": "Unmarred",
-   "ipa": "/ʌnˈmɑːrd/",
-   "respell": "un-MARRD",
-   "syllables": 2,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "starweave",
-   "term": "Starweave",
-   "ipa": "/ˈstɑːrwiːv/",
-   "respell": "STAR-weev",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "LOCKED",
-   "status": "proposed default"
-  },
-  {
-   "key": "ultraworld",
-   "term": "Ultraworld",
-   "ipa": "/ˈʌltrəwɜːrld/",
-   "respell": "UL-trah-wurld",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "gleam",
-   "term": "Gleam",
-   "ipa": "/ɡliːm/",
-   "respell": "GLEEM",
-   "syllables": 1,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "emberbearer",
-   "term": "Emberbearer",
-   "ipa": "/ˈɛmbərbɛərər/",
-   "respell": "EM-ber-bair-er",
-   "syllables": 4,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "emberstair",
-   "term": "Emberstair",
-   "ipa": "/ˈɛmbərstɛər/",
-   "respell": "EM-ber-stair",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "aethelin",
-   "term": "Aethelin",
-   "ipa": "/ˈeɪθəlɪn/",
-   "respell": "AY-theh-lin",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "solrex",
-   "term": "Solrex",
-   "ipa": "/ˈsɒlrɛks/",
-   "respell": "SOL-rex",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "velmara",
-   "term": "Velmara",
-   "ipa": "/vɛlˈmɑːrə/",
-   "respell": "vel-MAR-ah",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "korghast",
-   "term": "Korghast",
-   "ipa": "/ˈkɔːrɡæst/",
-   "respell": "KOR-gast",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "zyranthis",
-   "term": "Zyranthis",
-   "ipa": "/zɪˈrænθɪs/",
-   "respell": "zih-RAN-this",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "oria",
-   "term": "Oria",
-   "ipa": "/ˈɔːriə/",
-   "respell": "OR-ee-ah",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "amiri",
-   "term": "Amiri",
-   "ipa": "/əˈmɪəri/",
-   "respell": "ah-MEER-ee",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "velora",
-   "term": "Velora",
-   "ipa": "/vəˈlɔːrə/",
-   "respell": "veh-LOR-ah",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default",
-   "notes": "Awakened (staging). Distinct from the Wisdom Valora by vowel: veh-LOR-ah / vah-LOR-ah."
-  },
-  {
-   "key": "kadmor-vale",
-   "term": "Kadmor Vale",
-   "ipa": "/ˈkædmɔːr veɪl/",
-   "respell": "KAD-mor VAIL",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "ivo-solvane",
-   "term": "Ivo Solvane",
-   "ipa": "/ˈiːvoʊ ˈsɒlveɪn/",
-   "respell": "EE-voh SOL-vane",
-   "syllables": 4,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "ordan-vey",
-   "term": "Ordan Vey",
-   "ipa": "/ˈɔːrdən veɪ/",
-   "respell": "OR-dan VAY",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "maren-solvane-ket",
-   "term": "Maren Solvane-Ket",
-   "ipa": "/ˈmɛrən ˈsɒlveɪn kɛt/",
-   "respell": "MAR-en SOL-vane KET",
-   "syllables": 5,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "kaelindra-voss",
-   "term": "Kaelindra Voss",
-   "ipa": "/keɪˈlɪndrə vɒs/",
-   "respell": "kay-LIN-drah VOSS",
-   "syllables": 4,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "ryn",
-   "term": "Ryn",
-   "ipa": "/rɪn/",
-   "respell": "RIN",
-   "syllables": 1,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "velindris",
-   "term": "Velindris",
-   "ipa": "/vəˈlɪndrɪs/",
-   "respell": "veh-LIN-dris",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "solenne",
-   "term": "Solenne",
-   "ipa": "/soʊˈlɛn/",
-   "respell": "soh-LEN",
-   "syllables": 2,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "taura",
-   "term": "Taura",
-   "ipa": "/ˈtɔːrə/",
-   "respell": "TOR-ah",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "mireth",
-   "term": "Mireth",
-   "ipa": "/ˈmɪərɛθ/",
-   "respell": "MEER-eth",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "caelum",
-   "term": "Caelum",
-   "ipa": "/ˈkeɪləm/",
-   "respell": "KAY-lum",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default",
-   "notes": "The Void Ascendants file says he took the name Cael after Kael Thornfield, so the first syllable matches Kael."
-  },
-  {
-   "key": "vaelen",
-   "term": "Vaelen",
-   "ipa": "/ˈveɪlən/",
-   "respell": "VAY-len",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "lyrannis",
-   "term": "Lyrannis",
-   "ipa": "/lɪˈrænɪs/",
-   "respell": "lih-RAN-iss",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "vaelor",
-   "term": "Vaelor",
-   "ipa": "/ˈveɪlɔːr/",
-   "respell": "VAY-lor",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "PROPOSED",
-   "status": "proposed default",
-   "notes": "Candidate. Rejected: see 07_NAME_EVALUATION.md."
-  },
-  {
-   "key": "navor",
-   "term": "Navor",
-   "ipa": "/ˈnɑːvɔːr/",
-   "respell": "NAH-vor",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "PROPOSED",
-   "status": "proposed default",
-   "notes": "Candidate. Rejected: see 07_NAME_EVALUATION.md."
-  },
-  {
-   "key": "avarn",
-   "term": "Avarn",
-   "ipa": "/ˈævɑːrn/",
-   "respell": "AV-arn",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "PROPOSED",
-   "status": "proposed default",
-   "notes": "Candidate. Rejected: see 07_NAME_EVALUATION.md."
-  },
-  {
-   "key": "anmorach",
-   "term": "Anmorach",
-   "ipa": "/ænˈmɔːrəx/",
-   "respell": "an-MOR-ak",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "PROPOSED",
-   "status": "proposed default",
-   "notes": "Liturgical reading ends /-əx/; spoken default /-ək/."
-  },
-  {
-   "key": "halmorar",
-   "term": "Halmorar",
-   "ipa": "/hælˈmɔːrɑːr/",
-   "respell": "hal-MOR-ar",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "PROPOSED",
-   "status": "proposed default"
-  },
-  {
-   "key": "esmarach",
-   "term": "Esmarach",
-   "ipa": "/ɛsˈmærəx/",
-   "respell": "es-MAR-ak",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "PROPOSED",
-   "status": "proposed default"
-  },
-  {
-   "key": "imarhal",
-   "term": "Imarhal",
-   "ipa": "/ɪˈmɑːrhɑːl/",
-   "respell": "ih-MAR-hal",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "PROPOSED",
-   "status": "proposed default",
-   "notes": "Kept as a worked failure: spoken aloud it is heard as 'I'm Arhal'."
-  },
-  {
-   "key": "evenhand",
-   "term": "Evenhand",
-   "ipa": "/ˈiːvənhænd/",
-   "respell": "EE-ven-hand",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "PROPOSED",
-   "status": "proposed default"
-  },
-  {
-   "key": "cadence",
-   "term": "Cadence",
-   "ipa": "/ˈkeɪdəns/",
-   "respell": "KAY-dens",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "PROPOSED",
-   "status": "proposed default"
-  },
-  {
-   "key": "evened",
-   "term": "Evened",
-   "ipa": "/ˈiːvənd/",
-   "respell": "EE-vend",
-   "syllables": 2,
-   "stress": 1,
-   "tier": "PROPOSED",
-   "status": "proposed default"
-  },
-  {
-   "key": "stellaris",
-   "term": "Stellaris",
-   "ipa": "/stɛˈlɑːrɪs/",
-   "respell": "stel-AR-iss",
-   "syllables": 3,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "kael-thornfield",
-   "term": "Kael Thornfield",
-   "ipa": "/keɪl ˈθɔːrnfiːld/",
-   "respell": "KAYL THORN-feeld",
-   "syllables": 3,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "auren-vorath",
-   "term": "Auren Vorath",
-   "ipa": "/ˈɔːrən ˈvɔːræθ/",
-   "respell": "OR-en VOR-ath",
-   "syllables": 4,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "serevyn-ashvale",
-   "term": "Serevyn Ashvale",
-   "ipa": "/səˈrɛvɪn ˈæʃveɪl/",
-   "respell": "seh-REV-in ASH-vale",
-   "syllables": 5,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default",
-   "notes": "The files split between Serevyn and Selvyn (ledger I-14); this reading is for Serevyn."
-  },
-  {
-   "key": "thessaly-voidmother",
-   "term": "Thessaly Voidmother",
-   "ipa": "/ˈθɛsəli ˈvɔɪdmʌðər/",
-   "respell": "THES-ah-lee VOYD-muh-ther",
-   "syllables": 6,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "lorien-silkvoice",
-   "term": "Lorien Silkvoice",
-   "ipa": "/ˈlɔːriən ˈsɪlkvɔɪs/",
-   "respell": "LOR-ee-en SILK-voyss",
-   "syllables": 5,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "veshenka-dawnfallen",
-   "term": "Veshenka Dawnfallen",
-   "ipa": "/vɛˈʃɛŋkə ˈdɔːnfɔːlən/",
-   "respell": "vesh-EN-kah DAWN-fall-en",
-   "syllables": 6,
-   "stress": 2,
-   "tier": "STAGING",
-   "status": "proposed default"
-  },
-  {
-   "key": "caelum-ironfaith",
-   "term": "Caelum Ironfaith",
-   "ipa": "/ˈkeɪləm ˈaɪərnfeɪθ/",
-   "respell": "KAY-lum EYE-ern-fayth",
-   "syllables": 5,
-   "stress": 1,
-   "tier": "STAGING",
-   "status": "proposed default"
-  }
- ]
+  "meta": {
+    "version": "0.1.0",
+    "date": "2026-12-10",
+    "status": "STAGING"
+  },
+  "conventions": [
+    "Every reading here is a proposed default. CANON_LOCKED.md records no pronunciations; the Creator's ear decides, and a confirmed reading is logged in the STAGING LOG of this file's data source.",
+    "Capitals in the respelling mark the stressed syllable. The stress column gives that syllable's number.",
+    "ae and ey are read as the vowel in 'day' (Kaelith, Vaelith, Laeylinn).",
+    "A final ch in the Eldrian register has two readings: the spoken default is /k/; the liturgical reading is /x/, as in Bach. Voice tools use the /k/ spelling.",
+    "y is a consonant before a vowel (Yumiko, Aiyami) and a vowel elsewhere (Lyria, Lyssandria).",
+    "Gate frequencies are fictional constants of Arcanea. Nothing in this dictionary or the bible makes an acoustic or therapeutic claim about real-world frequencies.",
+    "The respelling and the Voice-tool spelling are for the Creator's own voice and music work; the IPA is the reference."
+  ],
+  "entries": [
+    {
+      "key": "lumina",
+      "term": "Lumina",
+      "ipa": "/ˈluːmɪnə/",
+      "respell": "LOO-mih-nah",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "nero",
+      "term": "Nero",
+      "ipa": "/ˈnɛroʊ/",
+      "respell": "NEH-roh",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default",
+      "notes": "Open first vowel keeps the Primordial apart from the Roman emperor's /ˈnɪəroʊ/."
+    },
+    {
+      "key": "arcanea",
+      "term": "Arcanea",
+      "ipa": "/ɑːrˈkeɪniə/",
+      "respell": "ar-KAY-nee-ah",
+      "syllables": 4,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "eldrian",
+      "term": "Eldrian",
+      "ipa": "/ˈɛldriən/",
+      "respell": "EL-dree-an",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "lumendell",
+      "term": "Lúmendell",
+      "ipa": "/ˈluːmɛndɛl/",
+      "respell": "LOO-men-del",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "malachar",
+      "term": "Malachar",
+      "ipa": "/ˈmæləkɑːr/",
+      "respell": "MAL-ah-kar",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default",
+      "notes": "Liturgical Eldrian reading ends /-xɑːr/ (as in Bach). Spoken default is /k/.",
+      "tts": "MAL-uh-kar"
+    },
+    {
+      "key": "lumenbright",
+      "term": "Lumenbright",
+      "ipa": "/ˈluːmənbraɪt/",
+      "respell": "LOO-men-bright",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "shinkami",
+      "term": "Shinkami",
+      "ipa": "/ʃɪnˈkɑːmi/",
+      "respell": "shin-KAH-mee",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "lyssandria",
+      "term": "Lyssandria",
+      "ipa": "/lɪˈsændriə/",
+      "respell": "lih-SAN-dree-ah",
+      "syllables": 4,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "leyla",
+      "term": "Leyla",
+      "ipa": "/ˈleɪlə/",
+      "respell": "LAY-lah",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "draconia",
+      "term": "Draconia",
+      "ipa": "/drəˈkoʊniə/",
+      "respell": "drah-KOH-nee-ah",
+      "syllables": 4,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "maylinn",
+      "term": "Maylinn",
+      "ipa": "/ˈmeɪlɪn/",
+      "respell": "MAY-lin",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default",
+      "notes": "Rhymes with Laeylinn on purpose: a bonded pair that echo."
+    },
+    {
+      "key": "alera",
+      "term": "Alera",
+      "ipa": "/əˈlɛrə/",
+      "respell": "ah-LEH-rah",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "lyria",
+      "term": "Lyria",
+      "ipa": "/ˈlɪəriə/",
+      "respell": "LEER-ee-ah",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "aiyami",
+      "term": "Aiyami",
+      "ipa": "/aɪˈjɑːmi/",
+      "respell": "eye-YAH-mee",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "elara",
+      "term": "Elara",
+      "ipa": "/ɛˈlɑːrə/",
+      "respell": "eh-LAH-rah",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "ino",
+      "term": "Ino",
+      "ipa": "/ˈiːnoʊ/",
+      "respell": "EE-noh",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "kaelith",
+      "term": "Kaelith",
+      "ipa": "/ˈkeɪlɪθ/",
+      "respell": "KAY-lith",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "veloura",
+      "term": "Veloura",
+      "ipa": "/vəˈlʊərə/",
+      "respell": "veh-LOOR-ah",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "draconis",
+      "term": "Draconis",
+      "ipa": "/drəˈkoʊnɪs/",
+      "respell": "drah-KOH-nis",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "laeylinn",
+      "term": "Laeylinn",
+      "ipa": "/ˈleɪlɪn/",
+      "respell": "LAY-lin",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "otome",
+      "term": "Otome",
+      "ipa": "/oʊˈtoʊmeɪ/",
+      "respell": "oh-TOH-meh",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "yumiko",
+      "term": "Yumiko",
+      "ipa": "/juːˈmiːkoʊ/",
+      "respell": "yoo-MEE-koh",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "sol",
+      "term": "Sol",
+      "ipa": "/soʊl/",
+      "respell": "SOHL",
+      "syllables": 1,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "vaelith",
+      "term": "Vaelith",
+      "ipa": "/ˈveɪlɪθ/",
+      "respell": "VAY-lith",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "kyuro",
+      "term": "Kyuro",
+      "ipa": "/ˈkjuːroʊ/",
+      "respell": "KYOO-roh",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "source",
+      "term": "Source",
+      "ipa": "/sɔːrs/",
+      "respell": "SORSS",
+      "syllables": 1,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "sophron",
+      "term": "Sophron",
+      "ipa": "/ˈsoʊfrɒn/",
+      "respell": "SOH-fron",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "kardia",
+      "term": "Kardia",
+      "ipa": "/ˈkɑːrdiə/",
+      "respell": "KAR-dee-ah",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "valora",
+      "term": "Valora",
+      "ipa": "/vəˈlɔːrə/",
+      "respell": "vah-LOR-ah",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "eudaira",
+      "term": "Eudaira",
+      "ipa": "/juːˈdeɪrə/",
+      "respell": "yoo-DAY-rah",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "orakis",
+      "term": "Orakis",
+      "ipa": "/ˈɔːrəkɪs/",
+      "respell": "OR-ah-kis",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "poiesis",
+      "term": "Poiesis",
+      "ipa": "/pɔɪˈiːsɪs/",
+      "respell": "poy-EE-sis",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "enduran",
+      "term": "Enduran",
+      "ipa": "/ɛnˈdʊrən/",
+      "respell": "en-DOOR-an",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "verithal",
+      "term": "Verithal",
+      "ipa": "/ˈvɛrɪθɑːl/",
+      "respell": "VEH-rih-thal",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "solvane",
+      "term": "Solvane",
+      "ipa": "/ˈsɒlveɪn/",
+      "respell": "SOL-vane",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "vantara",
+      "term": "Vantara",
+      "ipa": "/vænˈtɑːrə/",
+      "respell": "van-TAR-ah",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "thessara",
+      "term": "Thessara",
+      "ipa": "/θɛˈsɑːrə/",
+      "respell": "theh-SAR-ah",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default",
+      "notes": "Reserved name; see THESSARA.md. Not a godbeast."
+    },
+    {
+      "key": "shadowfen",
+      "term": "Shadowfen",
+      "ipa": "/ˈʃædoʊfɛn/",
+      "respell": "SHAD-oh-fen",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "unmarred",
+      "term": "Unmarred",
+      "ipa": "/ʌnˈmɑːrd/",
+      "respell": "un-MARRD",
+      "syllables": 2,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "starweave",
+      "term": "Starweave",
+      "ipa": "/ˈstɑːrwiːv/",
+      "respell": "STAR-weev",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "LOCKED",
+      "status": "proposed default"
+    },
+    {
+      "key": "ultraworld",
+      "term": "Ultraworld",
+      "ipa": "/ˈʌltrəwɜːrld/",
+      "respell": "UL-trah-wurld",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "gleam",
+      "term": "Gleam",
+      "ipa": "/ɡliːm/",
+      "respell": "GLEEM",
+      "syllables": 1,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "emberbearer",
+      "term": "Emberbearer",
+      "ipa": "/ˈɛmbərbɛərər/",
+      "respell": "EM-ber-bair-er",
+      "syllables": 4,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "emberstair",
+      "term": "Emberstair",
+      "ipa": "/ˈɛmbərstɛər/",
+      "respell": "EM-ber-stair",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "aethelin",
+      "term": "Aethelin",
+      "ipa": "/ˈeɪθəlɪn/",
+      "respell": "AY-theh-lin",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "solrex",
+      "term": "Solrex",
+      "ipa": "/ˈsɒlrɛks/",
+      "respell": "SOL-rex",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "velmara",
+      "term": "Velmara",
+      "ipa": "/vɛlˈmɑːrə/",
+      "respell": "vel-MAR-ah",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "korghast",
+      "term": "Korghast",
+      "ipa": "/ˈkɔːrɡæst/",
+      "respell": "KOR-gast",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "zyranthis",
+      "term": "Zyranthis",
+      "ipa": "/zɪˈrænθɪs/",
+      "respell": "zih-RAN-this",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "oria",
+      "term": "Oria",
+      "ipa": "/ˈɔːriə/",
+      "respell": "OR-ee-ah",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "amiri",
+      "term": "Amiri",
+      "ipa": "/əˈmɪəri/",
+      "respell": "ah-MEER-ee",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "velora",
+      "term": "Velora",
+      "ipa": "/vəˈlɔːrə/",
+      "respell": "veh-LOR-ah",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default",
+      "notes": "Awakened (staging). Distinct from the Wisdom Valora by vowel: veh-LOR-ah / vah-LOR-ah."
+    },
+    {
+      "key": "kadmor-vale",
+      "term": "Kadmor Vale",
+      "ipa": "/ˈkædmɔːr veɪl/",
+      "respell": "KAD-mor VAIL",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "ivo-solvane",
+      "term": "Ivo Solvane",
+      "ipa": "/ˈiːvoʊ ˈsɒlveɪn/",
+      "respell": "EE-voh SOL-vane",
+      "syllables": 4,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "ordan-vey",
+      "term": "Ordan Vey",
+      "ipa": "/ˈɔːrdən veɪ/",
+      "respell": "OR-dan VAY",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "maren-solvane-ket",
+      "term": "Maren Solvane-Ket",
+      "ipa": "/ˈmɛrən ˈsɒlveɪn kɛt/",
+      "respell": "MAR-en SOL-vane KET",
+      "syllables": 5,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "kaelindra-voss",
+      "term": "Kaelindra Voss",
+      "ipa": "/keɪˈlɪndrə vɒs/",
+      "respell": "kay-LIN-drah VOSS",
+      "syllables": 4,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "ryn",
+      "term": "Ryn",
+      "ipa": "/rɪn/",
+      "respell": "RIN",
+      "syllables": 1,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "velindris",
+      "term": "Velindris",
+      "ipa": "/vəˈlɪndrɪs/",
+      "respell": "veh-LIN-dris",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "solenne",
+      "term": "Solenne",
+      "ipa": "/soʊˈlɛn/",
+      "respell": "soh-LEN",
+      "syllables": 2,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "taura",
+      "term": "Taura",
+      "ipa": "/ˈtɔːrə/",
+      "respell": "TOR-ah",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "mireth",
+      "term": "Mireth",
+      "ipa": "/ˈmɪərɛθ/",
+      "respell": "MEER-eth",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "caelum",
+      "term": "Caelum",
+      "ipa": "/ˈkeɪləm/",
+      "respell": "KAY-lum",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default",
+      "notes": "The Void Ascendants file says he took the name Cael after Kael Thornfield, so the first syllable matches Kael."
+    },
+    {
+      "key": "vaelen",
+      "term": "Vaelen",
+      "ipa": "/ˈveɪlən/",
+      "respell": "VAY-len",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "lyrannis",
+      "term": "Lyrannis",
+      "ipa": "/lɪˈrænɪs/",
+      "respell": "lih-RAN-iss",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "vaelor",
+      "term": "Vaelor",
+      "ipa": "/ˈveɪlɔːr/",
+      "respell": "VAY-lor",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "PROPOSED",
+      "status": "proposed default",
+      "notes": "Candidate. Rejected: see 07_NAME_EVALUATION.md."
+    },
+    {
+      "key": "navor",
+      "term": "Navor",
+      "ipa": "/ˈnɑːvɔːr/",
+      "respell": "NAH-vor",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "PROPOSED",
+      "status": "proposed default",
+      "notes": "Candidate. Rejected: see 07_NAME_EVALUATION.md."
+    },
+    {
+      "key": "avarn",
+      "term": "Avarn",
+      "ipa": "/ˈævɑːrn/",
+      "respell": "AV-arn",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "PROPOSED",
+      "status": "proposed default",
+      "notes": "Candidate. Rejected: see 07_NAME_EVALUATION.md."
+    },
+    {
+      "key": "anmorach",
+      "term": "Anmorach",
+      "ipa": "/ænˈmɔːrəx/",
+      "respell": "an-MOR-ak",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "PROPOSED",
+      "status": "proposed default",
+      "notes": "Liturgical reading ends /-əx/; spoken default /-ək/."
+    },
+    {
+      "key": "halmorar",
+      "term": "Halmorar",
+      "ipa": "/hælˈmɔːrɑːr/",
+      "respell": "hal-MOR-ar",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "PROPOSED",
+      "status": "proposed default"
+    },
+    {
+      "key": "esmarach",
+      "term": "Esmarach",
+      "ipa": "/ɛsˈmærəx/",
+      "respell": "es-MAR-ak",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "PROPOSED",
+      "status": "proposed default"
+    },
+    {
+      "key": "imarhal",
+      "term": "Imarhal",
+      "ipa": "/ɪˈmɑːrhɑːl/",
+      "respell": "ih-MAR-hal",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "PROPOSED",
+      "status": "proposed default",
+      "notes": "Kept as a worked failure: spoken aloud it is heard as 'I'm Arhal'."
+    },
+    {
+      "key": "evenhand",
+      "term": "Evenhand",
+      "ipa": "/ˈiːvənhænd/",
+      "respell": "EE-ven-hand",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "PROPOSED",
+      "status": "proposed default"
+    },
+    {
+      "key": "cadence",
+      "term": "Cadence",
+      "ipa": "/ˈkeɪdəns/",
+      "respell": "KAY-dens",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "PROPOSED",
+      "status": "proposed default"
+    },
+    {
+      "key": "evened",
+      "term": "Evened",
+      "ipa": "/ˈiːvənd/",
+      "respell": "EE-vend",
+      "syllables": 2,
+      "stress": 1,
+      "tier": "PROPOSED",
+      "status": "proposed default"
+    },
+    {
+      "key": "stellaris",
+      "term": "Stellaris",
+      "ipa": "/stɛˈlɑːrɪs/",
+      "respell": "stel-AR-iss",
+      "syllables": 3,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "kael-thornfield",
+      "term": "Kael Thornfield",
+      "ipa": "/keɪl ˈθɔːrnfiːld/",
+      "respell": "KAYL THORN-feeld",
+      "syllables": 3,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "auren-vorath",
+      "term": "Auren Vorath",
+      "ipa": "/ˈɔːrən ˈvɔːræθ/",
+      "respell": "OR-en VOR-ath",
+      "syllables": 4,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "serevyn-ashvale",
+      "term": "Selvyn Ashvale",
+      "ipa": "/ˈsɛlvɪn ˈæʃveɪl/",
+      "respell": "SEL-vin ASH-vale",
+      "syllables": 4,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default",
+      "notes": "The files split between Selvyn and Serevyn (ledger I-14); the bible keeps Selvyn, the dominant spelling."
+    },
+    {
+      "key": "thessaly-voidmother",
+      "term": "Thessaly Voidmother",
+      "ipa": "/ˈθɛsəli ˈvɔɪdmʌðər/",
+      "respell": "THES-ah-lee VOYD-muh-ther",
+      "syllables": 6,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "lorien-silkvoice",
+      "term": "Lorien Silkvoice",
+      "ipa": "/ˈlɔːriən ˈsɪlkvɔɪs/",
+      "respell": "LOR-ee-en SILK-voyss",
+      "syllables": 5,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "veshenka-dawnfallen",
+      "term": "Veshenka Dawnfallen",
+      "ipa": "/vɛˈʃɛŋkə ˈdɔːnfɔːlən/",
+      "respell": "vesh-EN-kah DAWN-fall-en",
+      "syllables": 6,
+      "stress": 2,
+      "tier": "STAGING",
+      "status": "proposed default"
+    },
+    {
+      "key": "caelum-ironfaith",
+      "term": "Caelum Ironfaith",
+      "ipa": "/ˈkeɪləm ˈaɪərnfeɪθ/",
+      "respell": "KAY-lum EYE-ern-fayth",
+      "syllables": 5,
+      "stress": 1,
+      "tier": "STAGING",
+      "status": "proposed default"
+    }
+  ]
 }

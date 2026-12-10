@@ -11,7 +11,7 @@
 
 ## 1. Boundary with the real world
 
-These are in-world traditions. They make no claim about any real religion, spiritual practice or metaphysics, and they borrow no real tradition's scripture, hierarchy or terms (`00_EDITORIAL_CONSTITUTION.md`, fiction and religion). Legend I currently carries real-tradition names (Yggdrasil, Seraphim, the seven Archangel names, a "432 Hz" claim); ledger I-10 proposes replacing them. Until then, no new text cites them.
+These are in-world traditions. They make no claim about any real religion, spiritual practice or metaphysics, and they borrow no real tradition's scripture, hierarchy or terms (`00_EDITORIAL_CONSTITUTION.md`, fiction and religion). Legend I currently carries real-tradition names (Yggdrasil, Seraphim, the seven Archangel names, a "432 Hz" claim); ledger I-10 proposes replacing them. Until then, no new text depends on them beyond quoting Library III, flagged in I-10.
 
 ## 2. Five readings of the same world
 
@@ -23,7 +23,7 @@ Each tradition is a stance toward the exception principle (`01_COSMOGONY_AND_EAR
 | **The Proof** (Verithal) | An exception must be earned by showing the world already says yes | Humility before the First Song | Makes the poor and the sudden into suspects | Civic |
 | **The Remembrance** (Arbor pilgrims, Emberbearers) | Light is a trust: carry it, return it | Keeps the Arbor alive when institutions failed | Mistakes the carrying for the light | Devotional |
 | **The Open Door** (Void Ascendants, public voice) | Share the exceptions now, by any door | The Gates were never meant for a priesthood | Cannot say what it will not do | Insurgent |
-| **The Cadence** (the Evened, inner doctrine) | Stop the Arc at Experience; end want | Suffering is real and the Arc does not apologize | Its remedy is the end of choosing | Hidden |
+| **The Cadence** (the Evened, inner doctrine) | Stop the Arc at Experience; end want | Suffering is real and the Arc does not apologize | Its remedy is the end of choosing | Hidden, though its epithet has leaked into a rhyme |
 
 A story's best scene lets a believer of one tradition be right about another's failure.
 
@@ -33,13 +33,13 @@ The Library's "Thirteen" are drawn from the Seven Deadly Sins (`III:188`), a rea
 
 | Wisdom | Alone, it becomes | The tyranny's slogan (in-world) |
 |---|---|---|
-| Sophron (restraint, self-knowledge) | The Quiet Order | "Mastery is refusal." |
-| Kardia (compassion) | The Soft Hand | "No one shall be left to choose badly." |
-| Valora (courage) | The Banner | "The brave decide." |
-| Eudaira (flourishing) | The Garden Wall | "Flourish within the wall." |
-| Orakis (insight) | The Seeing | "What is foreseen is settled." |
-| Poiesis (making) | The Atelier | "Nothing unmade may stand." |
-| Enduran (persistence) | The Long Watch | "No change without proof." |
+| Sophron (structure, patterns) | The Quiet Order | "Mastery is refusal." |
+| Kardia (emotion, heart) | The Soft Hand | "No one shall be left to choose badly." |
+| Valora (courage, change) | The Banner | "The brave decide." |
+| Eudaira (joy, liberation) | The Garden Wall | "Flourish within the wall." |
+| Orakis (vision, intuition) | The Seeing | "What is foreseen is settled." |
+| Poiesis (creation, craft) | The Atelier | "Nothing unmade may stand." |
+| Enduran (endurance, completion) | The Long Watch | "No change without proof." |
 
 The sovereign's Cadence is the eighth thing: not a Wisdom pursued alone but all seven pursued to the point where choice is the only remaining defect.
 
@@ -53,7 +53,7 @@ The vault already carries the premises: Nero is not evil, Shadow is Void without
 4. **Power is the ability to ask the world for more.** It is never innocent, and it is not corrupt by nature.
 5. **Order and freedom need each other.** The First Song is order; the Second Song is freedom. A world with only one ends.
 
-Rule 3 is the test every sacrifice scene passes or fails. Shinkami's refusal and the nine sealed Guardians are the canonical cases: one refused a price, nine paid one they were not offered the chance to decline (`03_GATES_GUARDIANS_GODBEASTS.md`, section 5).
+Rule 3 is the test every sacrifice scene passes or fails. Shinkami's refusal and the nine sealed Guardians are the canonical cases: one refused a price, nine paid one whose offer is disputed (ledger I-19) (`03_GATES_GUARDIANS_GODBEASTS.md`, section 5).
 
 ---
 

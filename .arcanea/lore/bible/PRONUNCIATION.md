@@ -73,7 +73,7 @@
 | Otome | oh-TOH-meh | /oʊˈtoʊmeɪ/ | 3 | 2 | LOCKED | oh-TOH-meh |  |
 | Poiesis | poy-EE-sis | /pɔɪˈiːsɪs/ | 3 | 2 | LOCKED | poy-EE-sis |  |
 | Ryn | RIN | /rɪn/ | 1 | 1 | STAGING | RIN |  |
-| Serevyn Ashvale | seh-REV-in ASH-vale | /səˈrɛvɪn ˈæʃveɪl/ | 5 | 2 | STAGING | seh-REV-in ASH-vale | The files split between Serevyn and Selvyn (ledger I-14); this reading is for Serevyn. |
+| Selvyn Ashvale | SEL-vin ASH-vale | /ˈsɛlvɪn ˈæʃveɪl/ | 4 | 1 | STAGING | SEL-vin ASH-vale | The files split between Selvyn and Serevyn (ledger I-14); the bible keeps Selvyn, the dominant spelling. |
 | Shadowfen | SHAD-oh-fen | /ˈʃædoʊfɛn/ | 3 | 1 | LOCKED | SHAD-oh-fen |  |
 | Shinkami | shin-KAH-mee | /ʃɪnˈkɑːmi/ | 3 | 2 | LOCKED | shin-KAH-mee |  |
 | Sol | SOHL | /soʊl/ | 1 | 1 | LOCKED | SOHL |  |

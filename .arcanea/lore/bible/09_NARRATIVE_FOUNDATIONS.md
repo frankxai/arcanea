@@ -18,12 +18,12 @@ One sentence: *an unasked-for light, a world that has forgotten how to ask for e
 | 1 | The Gray Years end; the Charter holds; Gate-Touched are managed, not welcomed | `STORY_ENGINE.md:427-433` |
 | 2 | A Foundation Gate erupts in Ironhold; the Flagship Team is assembled | Kael Thornfield; `FLAGSHIP_TEAM.md` |
 | 3 | The seal thins; Velindris confirms it through Archive analysis | `VOID_ASCENDANTS.md` |
-| 4 | The Ascendants' public campaign and the Preservationists' answer escalate | Serevyn Ashvale |
+| 4 | The Ascendants' public campaign and the Preservationists' answer escalate | Selvyn Ashvale |
 | 5 | The Emberbearer walks to the Arbor; Stellaris is found | `ARBOR_OF_FIRST_LIGHT.md` |
 | 6 | Auren faces the same Gate the sovereign faced | `06_THE_SOVEREIGN.md` |
 | 7 | The tenth refusal: Shinkami's, repeated by someone else | `03_GATES_GUARDIANS_GODBEASTS.md` |
 
-The ending is a choice, not a defeat: the sovereign is not killed. The question he asked is answered by someone who has also seen every timeline.
+The ending is a choice, not a defeat: the sovereign is not killed. His question is left standing, and M-01 and M-05 stay unanswered.
 
 ## 2. Per medium
 

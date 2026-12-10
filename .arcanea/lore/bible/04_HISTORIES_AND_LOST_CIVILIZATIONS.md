@@ -13,13 +13,13 @@
 
 The corpus carries two incompatible year counts (ledger I-01). The Library dates the present as "year 126 of the Eighth Age (Earth Year 2026)" (`VII_THE_ULTRAWORLD.md:535`). The Story Engine runs Eighth Age years to 612 (`STORY_ENGINE.md:427-433`). Both cannot be one count.
 
-**Proposal.** An **Age** is a cosmic era: it ends when the Arc turns, not when a calendar says so. A **year-count** is local: each people numbers from its own founding, and no exchange rate to Earth years exists. "Year 612" is the Verithal count. "Year 126" is a count the Library's Earth-side narrator uses for the Ultraworld's own opening. The Creator never needs a conversion because the Parting (`01_COSMOGONY_AND_EARTH.md`) removed the shared clock.
+**Proposal.** An **Age** is a cosmic era: it ends when the Arc turns, not when a calendar says so. A **year-count** is local: each people numbers from its own founding, and no exchange rate to Earth years exists. "Year 612" is the Arcanean count (the Story Engine's). "Year 126" is an Earth-side count of the Ultraworld's opening only. The Creator never needs a conversion because the Parting (`01_COSMOGONY_AND_EARTH.md`) removed the shared clock.
 
 | Rule | Effect |
 |---|---|
 | Ages are named by what ended them | An Age is a story, not a duration |
 | Year-counts belong to a people | A text always says whose count it uses |
-| No Age has a length in Earth years | Removes the three-thousand-year seal collision (I-01) |
+| Ages carry no Earth-year length on Arcanea | Removes the three-thousand-year seal collision (I-01) |
 
 ## 2. The Ages
 
@@ -32,12 +32,12 @@ The corpus carries two incompatible year counts (ledger I-01). The Library dates
 | Fourth | The Great Error (a creator-principles chapter); "Archon" documented in a Thal'Marian text (`LEAGUES_AND_ORDERS.md:570`) | `book/creator-principles/` | STAGING |
 | Fifth | Malachar's rise and Fall; the First War; the Siege; the Sealing | Library III and IV | STAGING |
 | Sixth | The Ten's silence begins (PROPOSED reading, ledger I-06) | Absence of testimony | PROPOSED |
-| Seventh | The Great Symphony; Nero strikes; the Stilling | `THE_STILLING.md` | STAGING |
+| Seventh | The Great Symphony; Nero strikes; the Stilling | `book/legends-of-arcanea/the-stilling-and-the-first-proof.md` | STAGING |
 | Eighth | Gray Years; Aetherhaven; the Charter; the present | `STORY_ENGINE.md` | STAGING |
 
 The Second, Fourth and Sixth Ages are sparse on purpose. They are where later stories dig, and the ledger marks them as open ground rather than gaps (`MYSTERY_LEDGER.md`).
 
-**The Sealing and the Gray Years.** The Sealing War ends the Fifth Age. The Gray Years follow the Stilling at the end of the Seventh. The seal is "three thousand years old" in people's mouths because three thousand is how long the silence has been felt, not an Earth count (ledger I-01).
+**The Sealing and the Gray Years.** On the Story Engine's order the Sealing War ends the Fifth Age and the Gray Years follow the Stilling. Two other staged sources place the Stilling and the Gray Years differently, so rows from Fifth to Eighth are not settled (ledger I-17). The seal is "three thousand years old" in people's mouths because three thousand is how long the silence has been felt, not an Earth count (ledger I-01).
 
 ## 3. Peoples who came before
 

@@ -112,7 +112,7 @@
       "class": "Epithet",
       "tier": "PROPOSED",
       "role": "The name Malachar's inner followers use after the Fall",
-      "summary": "Replaces the lost surname Lumenbright. It sounds like fairness and means levelling. Used by the inner doctrine and never by the Ascendants' public voice.",
+      "summary": "Replaces the lost surname Lumenbright. It sounds like fairness and means levelling. Used by the inner doctrine and never by the Ascendants' public voice. It has leaked into a Verithal counting rhyme (FRAGMENTS_THE_SOVEREIGN.md).",
       "answers": "Marks the doctrine: equal hand, no peaks, no valleys.",
       "sources": [],
       "relations": [
@@ -300,12 +300,12 @@
     },
     {
       "id": "serevyn-ashvale",
-      "name": "Serevyn (Selvyn) Ashvale",
+      "name": "Selvyn (Serevyn) Ashvale",
       "register": "Ascendant",
       "class": "Herald of Fracture",
       "tier": "STAGING",
       "role": "First Herald; architect of recruitment and ideology",
-      "summary": "Spelled Selvyn in the Story Engine and Serevyn in the faction file (ledger I-14). His legitimate reform campaign is also Malachar's escape plan.",
+      "summary": "Spelled Selvyn in the Story Engine and Serevyn in the faction file; the bible keeps Selvyn (ledger I-14). His legitimate reform campaign is also Malachar's escape plan.",
       "answers": "Share the exceptions out, now, by any door.",
       "sources": [
         ".arcanea/lore/VOID_ASCENDANTS.md:194",
@@ -560,7 +560,7 @@
       "class": "Bonded",
       "tier": "STAGING",
       "role": "Beast-rider; scout and blade",
-      "summary": "Bonded to Vaerith during a Nero Strike, young and sure they would die. A field-forged bond.",
+      "summary": "Bonded to Vaerith during a Nero Strike, young and sure they would die. A field-forged bond with a lesser beast, Vaerith, who is not of the Ten.",
       "answers": "Hold the exception closer after meeting its loss.",
       "sources": [
         ".arcanea/lore/FLAGSHIP_TEAM.md:29",

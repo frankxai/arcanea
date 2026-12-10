@@ -979,12 +979,6 @@
       "tier": "LOCKED"
     },
     {
-      "from": "hungry-void",
-      "to": "nero",
-      "rel": "aspect-of",
-      "tier": "STAGING"
-    },
-    {
       "from": "lumina",
       "to": "the-arc",
       "rel": "created",
@@ -1334,12 +1328,6 @@
     },
     {
       "from": "doctrine-cadence",
-      "to": "the-evened",
-      "rel": "powers",
-      "tier": "PROPOSED"
-    },
-    {
-      "from": "shadow",
       "to": "the-evened",
       "rel": "powers",
       "tier": "PROPOSED"

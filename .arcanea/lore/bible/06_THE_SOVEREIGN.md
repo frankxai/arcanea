@@ -4,7 +4,7 @@
 > **Last Updated**: 2026-12-10
 > **Purpose**: The antagonist as an intellectually formidable fallen sovereign who imposes order by eliminating freedom: origin, motive, doctrine, followers, historical influence.
 > **Layer**: 1 (vault voice)
-> **Design lineage**: Applies the corruption-as-interest pattern (`MAGIC_MECHANISMS.md` section 2.5) and a doctrine built from a true premise. Rejects the dark-lord-as-evil-for-its-own-sake pattern and the fallen-chosen-one revenge pattern; the closest single source for the mechanics of the Open Hand is a franchise's binding vow, so the Open Hand is built as a limit on the world, not a contract between parties.
+> **Design lineage**: Applies the corruption-as-interest pattern (`MAGIC_MECHANISMS.md` section 2.5) and a doctrine built from a true premise. Rejects the dark-lord-as-evil-for-its-own-sake pattern and the fallen-chosen-one revenge pattern; the nearest sources are forbidden-compulsion rules in popular fantasy and a voice that commands in a well-known desert epic, so the Open Hand is distanced by its persuasion loophole and its Shadow residue. The premise (suffering ended by ending choice) is genre commons and is carried by the doctrine's reasoning, not its premise alone.
 > **Touches LOCKED canon**: No. The name Malachar, his Former Title, the forced-fusion refusal and the Shadowfen seal are locked and used unchanged (`CANON_LOCKED.md:103-111`). Everything marked PROPOSED is new.
 
 ---
@@ -13,7 +13,7 @@
 
 Malachar was the First Eldrian Luminor and Lumina's Champion, the brightest of her champions. The vault states this and states that Shinkami refused him at the Source Gate when he attempted forced fusion (`CANON_LOCKED.md:103-111`). The tragedy is already written. This chapter supplies his reasoning, not a new fall.
 
-**Name.** *Malachar* is locked. The lost surname *Lumenbright* is replaced in the inner doctrine by the epithet **Evenhand** (PROPOSED). Etymology: English *even* + *hand*, "the equal hand." It sounds like fairness and means levelling. The name evaluation is in `07_NAME_EVALUATION.md`.
+**Name.** *Malachar* is locked. The lost surname *Lumenbright* is replaced in the inner doctrine by the epithet **Evenhand** (PROPOSED). The inner doctrine uses it; once it leaks it becomes a children's counting rhyme (`FRAGMENTS_THE_SOVEREIGN.md`). Etymology: English *even* + *hand*, "the equal hand." It sounds like fairness and means levelling. The name evaluation is in `07_NAME_EVALUATION.md`.
 
 ## 2. The motive
 
@@ -45,16 +45,16 @@ Those who are Evened are not a species. They are people whose will has been left
 
 | Group | Who | Why they follow | Fault line |
 |---|---|---|---|
-| **The Heralds** | Serevyn Ashvale, Thessaly Voidmother, Lorien Silkvoice, Caelum Ironfaith, Veshenka Dawnfallen | Each was wronged by an institution that called them dangerous | Each wants something the sovereign cannot give: justice, not levelling |
+| **The Heralds** | Selvyn Ashvale, Thessaly Voidmother, Lorien Silkvoice, Caelum Ironfaith, Veshenka Dawnfallen | Each was wronged by an institution that called them dangerous | Each wants something the sovereign cannot give: justice, not levelling |
 | **The Ascendants (public)** | Gate-Touched and the unwelcomed | The Gates were never a priesthood's | They do not know the doctrine beneath |
 | **The Evened (inner)** | Those who have narrowed | Rest | They no longer have another answer |
 | **The Reformist lane** | Institutional allies who share one premise | Reform from inside | They would stop at the premise |
 
-Serevyn's legitimate reform campaign is also Malachar's escape plan (`FACTIONS.md` and ledger I-14). The sovereign's best asset is that most of his followers are right about something.
+Selvyn's legitimate reform campaign is also Malachar's escape plan (`STORY_ENGINE.md:122`; ledger I-14). The sovereign's best asset is that most of his followers are right about something.
 
 ## 6. Historical influence
 
-- **The Fifth Age.** He opened nine Gates (ledger I-03: reconciled to nine), served ten thousand years across Ages 1 to 5, and held a seven-year peerage within the last stretch.
+- **The Fifth Age.** He opened nine Gates by paying and the tenth on credit (ledger I-03), served ten thousand years across Ages 1 to 5, and held a seven-year peerage within the last stretch.
 - **The Fall.** The forced-fusion attempt, Shinkami's refusal, the descent into the Hungry Void.
 - **After the Sealing.** The Binding holds him in the Shadowfen. Nine sealed Guardian-and-Godbeast pairs are the bars; Shinkami's refusal is the tenth (`03_GATES_GUARDIANS_GODBEASTS.md`, section 5).
 - **Influence without presence.** The Gray Years' institutions (the Charter, the Corps) were built partly in answer to his premise, which makes the Preservationist lane his unwitting inheritors.
@@ -64,7 +64,7 @@ Serevyn's legitimate reform campaign is also Malachar's escape plan (`FACTIONS.m
 | Test | Result |
 |---|---|
 | Is his premise false? | No. Unasked-for suffering is real |
-| Is his method a crime? | Yes, by the Open Hand; its price is Shadow |
+| Is his method a crime? | Not by the Open Hand: every step of the Cadence is chosen. The crime is the forced fusion, the one compulsion he attempted |
 | Does he want to rule? | No. He wants the Arc to stop |
 | Can he be argued with? | Yes, and that is what makes him dangerous |
 | What does he fear? | The tenth refusal: that the Source was right to refuse |

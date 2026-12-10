@@ -1,7 +1,7 @@
 # Arcanea Cosmology Graph
 
 > **Status**: STAGING ⏳ — generated from `data/cosmology-graph.json`. Do not edit by hand.
-> **Version**: 0.1.0 · 91 nodes · 87 edges
+> **Version**: 0.1.0 · 91 nodes · 85 edges
 > **Touches LOCKED canon**: No. Edge style shows tier: solid = LOCKED, dotted = existing STAGING, thick = PROPOSED by this bible.
 
 ## Node counts by tier
@@ -41,7 +41,6 @@ flowchart TD
   el_void -->|aspect-of| nero
   el_spirit -->|aspect-of| lumina
   shadow -->|corrupted-form-of| el_void
-  hungry_void -.->|aspect-of| nero
   lumina -.->|created| the_arc
   nero -.->|created| the_arc
   lumina -.->|created| first_song
@@ -151,7 +150,6 @@ flowchart TD
   void_ascendants -.->|answers-to| voice
   void_ascendants ==>|answers-to| doctrine_cadence
   doctrine_cadence ==>|powers| the_evened
-  shadow ==>|powers| the_evened
   collective_belief -.->|powers| harmonic_cage
   harmonic_cage -.->|contains| shadowfen
   godbeast_dungeons ==>|powers| harmonic_cage

@@ -42,7 +42,7 @@ A score of 1 on **Collision** or **IP** is a hard gate: reject regardless of tot
 | **Halmorar** | original | 28/40 | conditional | Clean, but three open vowels cannot be spat in anger. |
 | **Imarhal** | original | 24/40 | reject | Said aloud it is a sentence: "I'm Arhal". Kept as a worked failure. |
 | **Voranthal** | original | 23/40 | reject | Active Turkish series title; echoes Vorath. |
-| **Evenhand** | epithet | 36/40 | adopt | English compound; touches no locked name; says the doctrine. |
+| **Evenhand** | epithet | 35/40 | adopt | English compound; touches no locked name; says the doctrine. Collides with a Forgotten Realms family, a game character and a games shop. |
 
 ## 4. Why each supplied name fails, in the ear
 
@@ -57,6 +57,7 @@ A score of 1 on **Collision** or **IP** is a hard gate: reject regardless of tot
 - **Dialogue.** It can be hissed, whispered, or sung. "The Evenhand has asked."
 - **Music.** Two strong beats, an open vowel, a nasal close: a four-note motif (`music/name-motifs.abc`, unrendered).
 - **Culture.** An English compound; no real-language trap found.
+- **IP.** Not clear of use. An independent screen and a re-check found a Forgotten Realms family named Evenhand, Auric Evenhand in the game Malediction, an item called Evenhand Blade and a games shop. None is a major franchise element, and the word is common English, so it passes the gate at 3. The Creator should decide whether that overlap matters. "The Evened" returned nothing.
 - **Story.** It reads as fairness and means levelling; the reader learns to hear the second meaning, which is the sovereign's whole movement.
 - **Collision.** It touches no locked name and rhymes with nothing in the corpus.
 
@@ -70,7 +71,7 @@ Its limit: it is an epithet, not a throne-name. The inner doctrine says it; the 
 
 ## 7. Limits of this screen
 
-The IP column is a search-engine screen run on 2026-12-10, not legal clearance. Zero web results is weak negative evidence, not a finding of no conflict. Scores are the drafter's judgment. Open pull requests (#76 Nethyssa, #167 the Synth faction "the Declared") are not in-tree and were not checked for overlap with any name here.
+The IP column is a search-engine screen run on 2026-12-10, not legal clearance. The Evenhand screen was first missed and then run after an independent review caught it. Zero web results is weak negative evidence, not a finding of no conflict. Scores are the drafter's judgment. Open pull requests (#76 Nethyssa, #167 the Synth faction "the Declared") are not in-tree and were not checked for overlap with any name here.
 
 ---
 

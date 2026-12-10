@@ -53,7 +53,7 @@
 
 | Name | Class | Tier | Role | Answer to the exception question | Media |
 |---|---|---|---|---|---|
-| Serevyn (Selvyn) Ashvale | Herald of Fracture | STAGING | First Herald; architect of recruitment and ideology | Share the exceptions out, now, by any door. | novel, anime |
+| Selvyn (Serevyn) Ashvale | Herald of Fracture | STAGING | First Herald; architect of recruitment and ideology | Share the exceptions out, now, by any door. | novel, anime |
 | Thessaly Voidmother (born Corwen) | Herald of Hunger | STAGING | Herald of Hunger | Rage as an answer to an institution that called her dangerous. | novel, anime |
 | Lorien Silkvoice (born Castellan) | Herald of Silence | STAGING | Herald of Silence | Knowledge as a weapon. | novel |
 | Caelum Ironfaith | Synth; Herald of Memory | STAGING | Herald of Memory | Demand recognition; pay with the self. | novel |

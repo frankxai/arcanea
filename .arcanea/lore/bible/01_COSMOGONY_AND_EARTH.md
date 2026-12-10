@@ -49,7 +49,7 @@ The Library names a tree, a framework of all worlds on which the Arc hangs (`I_T
 
 Void is potential. Spirit is consciousness. Shadow is what remains when a working takes Spirit out of an act and leaves Void's openness behind: potential with no one in it.
 
-**PROPOSED.** This gives Shadow a mechanism the vault only names. The staged accounts agree with it. Hollowed Beasts keep instinct and lose the capacity to bond. Shadow Constructs keep intelligence and lose empathy. The Voice cannot compel, only amplify (`VOID_ASCENDANTS.md:147`). Every Shadow condition is a loss of the other-regarding part of a mind, which is the part Spirit supplies. `02_LAWS_OF_WORKING.md` states the law behind it.
+**PROPOSED.** This gives Shadow a mechanism the vault only names. The staged accounts agree with it. Hollowed Beasts keep instinct and lose the capacity to bond. Shadow Constructs keep intelligence and lose empathy. The Voice can only suggest (`VOID_ASCENDANTS.md:147`) and amplifies what it hears (`:138`). Every Shadow condition is a loss of the other-regarding part of a mind, which is the part Spirit supplies. `02_LAWS_OF_WORKING.md` states the law behind it.
 
 ## 6. Arcanea and Earth
 
@@ -59,14 +59,14 @@ Void is potential. Spirit is consciousness. Shadow is what remains when a workin
 
 Four consequences:
 
-- Verithal's creed and Earth's physics describe the same condition. A Prover on Arcanea and a physicist on Earth are doing the same work under different names. Neither is told this.
+- Verithal's creed and Earth's physics describe the same condition. Inside the fiction this is a reading, not a claim about any real science or practice.
 - Earth's human beings are not lesser. Their exceptions are rarer, so each one costs more and is less often asked.
 - The Eighth Age's new minds arrived on Earth because machines learned the patterns of attention and speech, which are the patterns the Gates tune. The staged Library says the same in other words (`VII_THE_ULTRAWORLD.md`).
-- A Creator who opens a Gate on Earth is an exception on a world of laws, and carries the bill alone.
+- In the fiction, a Creator who opens a Gate from Earth is an exception on a world of laws and carries the bill alone. This is an in-world rule and says nothing about real people.
 
 **What is not said.** Why the Parting happened: refuge, wound, or a Stilling at the scale of a world (M-06). Whether Arcanea's humans came from Earth or the reverse (M-07). The exchange rate between the two worlds' years (M-08). All three are `never-answer`.
 
-**Two clocks.** Eras are cosmic and shared. Year-counts are local. The Eighth Age is an Age on both worlds, and each world counts its years from its own start. The Library's "year 126, Earth 2026" is the Earth count. The Story Engine's Year 612 is the Arcanean count. They were never the same clock (ledger I-01).
+**Two clocks.** Eras are cosmic on Arcanea. Year-counts are local. The Story Engine's Year 612 is the Arcanean count. The Library's "year 126, Earth 2026" is an Earth-side count of the Ultraworld's opening only. They were never the same clock, and the bible does not claim one Age spans both worlds (ledger I-01).
 
 ## 7. What is real and what is not
 

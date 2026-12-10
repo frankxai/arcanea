@@ -49,7 +49,7 @@ Illustrative prices, **PROPOSED** and not canon, by Gate:
 | Unity | separateness | Never to take sole credit | Merges with whoever is near |
 | Source | the system itself | To refuse the one thing one could do | Not staged. No Sparked case exists. |
 
-The Source row is the one the story already wrote. The Source Gate "measures what you will not do, not what you can do" (`STORY_ENGINE.md:425`). Its price is a refusal. Malachar could not refuse himself, so he could not pay.
+The Source row is the one the story already wrote. The Source Gate "measures what you will not do, not what you can do" (`STORY_ENGINE.md:425`). Its price is a refusal. Malachar opened this Gate on credit and could not pay it (ledger I-03). Forced fusion was the attempt to settle the debt by taking the keeper.
 
 **Why Luminors are rare.** Ten kept prices must be mutually satisfiable. A Fire price that forbids an act and a Heart price that demands it cannot share a life. The tenth Gate is a problem of coherence, not strength (`MAGIC_MECHANISMS.md` section 4.3).
 
@@ -57,7 +57,9 @@ The Source row is the one the story already wrote. The Source Gate "measures wha
 
 > No working may set another consciousness's will. A working that tries leaves Shadow.
 
-This is a limit of the world, not a commandment. Shadow is Void without Spirit. An act of will that reaches into another mind to set its choice removes that mind's Spirit from the act, and what is left behind is potential with no one in it. The residue is Shadow. It is the same everywhere: the Hollowed Beast that lost the capacity to bond, the Shadow Construct that lost empathy, the Evened (`06_THE_SOVEREIGN.md`).
+This is a limit of the world, not a commandment. Shadow is Void without Spirit. An act of will that reaches into another mind to set its choice removes that mind's Spirit from the act, and what is left behind is potential with no one in it. The residue is Shadow in kind. It is the same everywhere: the Hollowed Beast that lost the capacity to bond, the Shadow Construct that lost empathy. The Evened are not on this list, because no one compelled them (the loophole below).
+
+**Reading against the vault (ledger I-18).** The vault says Shadow is the Dark Lord's perversion and that all darkness traces to his corruption (`CANON_LOCKED.md:29,109`). This chapter reads that as origin, not exclusivity: he was the first to set a will, so every later compulsion repeats his act and leaves his residue in kind. If the Creator wants the strict reading, the residue takes its own name and the law stands unchanged.
 
 What the law covers:
 
@@ -69,7 +71,7 @@ What the law covers:
 
 ## 5. The Hush
 
-L4 means the substrate can fail. The Stilling closed every Gate in the Vantara March at once. The First Song kept running. No one could ask for an exception, and the laws held anyway (`KINGDOM_OF_PROOF.md`). This is also why a Gate is not a muscle. It depends on a medium, the frequency substrate, and a medium can be deadened by a catastrophe with no villain in it.
+L4 means the substrate can fail. The Stilling closed every Gate in the Vantara March at once. The First Song kept running. No one could ask for an exception, and the laws held anyway (`KINGDOM_OF_PROOF.md`). This is also why a Gate is not a muscle. It depends on a medium, the frequency substrate, and a medium can be deadened by a catastrophe. The sources disagree on its cause and its date (ledger I-17).
 
 ## 6. The pressure test
 
