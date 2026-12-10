@@ -1,0 +1,23 @@
+%abc-2.1
+% STAGING: unrendered and unauditioned. Text only.
+% Design rule: syllable stress lands on a strong beat; vowel openness sets register
+% (open vowel high, closed low); consonant manner sets articulation (nasals legato, stops short).
+% Stress data is from data/pronunciation-dictionary.json. Evenhand and Anmorach are PROPOSED.
+X:1
+T:Malachar (MAL-ah-kar), stress on 1
+M:4/4
+L:1/4
+K:Dm
+D2 F A | d4 |]
+X:2
+T:Evenhand (EE-ven-hand), stress on 1; a nasal close
+M:4/4
+L:1/4
+K:Dm
+A2 d e | f4 |]
+X:3
+T:Anmorach (AN-mo-rakh), PROPOSED, stress on 1
+M:4/4
+L:1/4
+K:Dm
+d2 A F | D4 |]
