@@ -119,6 +119,40 @@ export async function POST(req: NextRequest) {
       );
     }
 
+    if (operation === 'image-to-video' && imageUrl) {
+      const isSafeUrl = (() => {
+        try {
+          const parsed = new URL(imageUrl);
+          if (parsed.protocol !== 'https:') return false;
+          const allowedHosts = (process.env.ALLOWED_IMAGE_HOSTS || '')
+            .split(',')
+            .map((h) => h.trim().toLowerCase())
+            .filter(Boolean);
+          if (allowedHosts.length > 0) {
+            return allowedHosts.includes(parsed.hostname.toLowerCase());
+          }
+          // Block obvious internal/private targets when no allowlist configured
+          const host = parsed.hostname.toLowerCase();
+          if (host === 'localhost' || host === '0.0.0.0') return false;
+          if (/^(10|127)\./.test(host)) return false;
+          if (/^192\.168\./.test(host)) return false;
+          if (/^172\.(1[6-9]|2[0-9]|3[0-1])\./.test(host)) return false;
+          if (host === '169.254.169.254') return false;
+          if (host.endsWith('.internal') || host.endsWith('.local')) return false;
+          return true;
+        } catch {
+          return false;
+        }
+      })();
+
+      if (!isSafeUrl) {
+        return NextResponse.json(
+          { error: 'Invalid or disallowed image URL' },
+          { status: 400 }
+        );
+      }
+    }
+
     // Initialize provider
     const veo = createVeoProvider({
       apiKey: process.env.GEMINI_API_KEY,
