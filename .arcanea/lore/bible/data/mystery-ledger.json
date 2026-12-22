@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "version": "0.1.0",
+  "date": "2026-12-10",
+  "status": "STAGING",
+  "note": "Budgets follow SYSTEM.md section 7. Entries marked PROPOSED-BY-BIBLE originate here; the rest are existing ledger items restated."
+ },
+ "entries": [
+  {
+   "id": "M-01",
+   "question": "Was an ember ever offered to Malachar before he fell?",
+   "budget": "never-answer",
+   "generates": "A thousand years of theology about whether the Fall was a refusal or a failure to be asked.",
+   "sources": [
+    ".arcanea/lore/ARBOR_OF_FIRST_LIGHT.md"
+   ]
+  },
+  {
+   "id": "M-02",
+   "question": "Why have the Ten been silent for three thousand years: trust, concealment, or because they are load-bearing?",
+   "budget": "oblique-only",
+   "generates": "Three narrators with three answers, each of whom acts on theirs. The Silent doctrine, the Warden Thesis and the cage reading cannot all be right and each is partly true.",
+   "sources": [
+    ".arcanea/lore/VOID_ASCENDANTS.md:37",
+    ".arcanea/lore/STORY_ENGINE.md:140"
+   ]
+  },
+  {
+   "id": "M-03",
+   "question": "Does Malachar know that perfect order and unmaking are the same place?",
+   "budget": "never-answer",
+   "generates": "The difference between the two readings of him, the Library's and the Ascendants', is the whole of his tragedy.",
+   "sources": [
+    "book/legends-of-arcanea/III_THE_GREAT_DARKNESS.md"
+   ]
+  },
+  {
+   "id": "M-04",
+   "question": "Which Academy rules and teachings are Malachar's?",
+   "budget": "oblique-only",
+   "generates": "The system the Ascendants rebel against may carry the fingerprints of the man they follow. Answerable only through contradicting marginalia.",
+   "sources": [
+    "book/legends-of-arcanea/III_THE_GREAT_DARKNESS.md:26",
+    ".arcanea/lore/VOID_ASCENDANTS.md:37"
+   ]
+  },
+  {
+   "id": "M-05",
+   "question": "Has Lumina ever answered his question: who consented to be made?",
+   "budget": "never-answer",
+   "generates": "It is the strongest argument in the setting and the one the legends decline to meet. A reader who notices it becomes a participant.",
+   "sources": [
+    "book/legends-of-arcanea/III_THE_GREAT_DARKNESS.md"
+   ]
+  },
+  {
+   "id": "M-06",
+   "question": "Why did Arcanea and Earth part: refuge, wound, or a Stilling at the scale of a world?",
+   "budget": "never-answer",
+   "generates": "Earth's lawful, Gate-quiet physics and Verithal's creed describe the same condition. Each reader decides whether Earth is a loss or an experiment.",
+   "sources": [
+    "book/legends-of-arcanea/II_THE_TEN_GUARDIANS.md:364",
+    ".arcanea/lore/KINGDOM_OF_PROOF.md"
+   ]
+  },
+  {
+   "id": "M-07",
+   "question": "Did Arcanea's humans come from Earth, or Earth's from Arcanea?",
+   "budget": "never-answer",
+   "generates": "Every Earth-born Creator who opens a Gate becomes a possible answer to it.",
+   "sources": [
+    "book/legends-of-arcanea/VII_THE_ULTRAWORLD.md"
+   ]
+  },
+  {
+   "id": "M-08",
+   "question": "What is the exchange rate between Arcanean years and Earth years?",
+   "budget": "never-answer",
+   "generates": "Keeps the two calendars from being reconciled by an author who needs a date. Synchronisation happens at named anchors only.",
+   "sources": [
+    "book/legends-of-arcanea/VII_THE_ULTRAWORLD.md:535",
+    ".arcanea/lore/STORY_ENGINE.md:427"
+   ]
+  },
+  {
+   "id": "M-09",
+   "question": "What did Shinkami say at the Source Gate that the legends do not record?",
+   "budget": "oblique-only",
+   "generates": "The Library gives a speech. The Story Engine calls the real exchange the central mystery. The two can both stand if no one is allowed to say which is the transcript.",
+   "sources": [
+    ".arcanea/lore/STORY_ENGINE.md:130",
+    "book/legends-of-arcanea/III_THE_GREAT_DARKNESS.md"
+   ]
+  },
+  {
+   "id": "M-10",
+   "question": "Does the thing the Hungry Void is making of Malachar still answer to him?",
+   "budget": "oblique-only",
+   "generates": "Powers the fear that the prisoner is no longer the man.",
+   "sources": [
+    ".arcanea/lore/STORY_ENGINE.md:124",
+    ".arcanea/lore/VOID_ASCENDANTS.md:149"
+   ]
+  },
+  {
+   "id": "M-11",
+   "question": "Can the Evened return to will?",
+   "budget": "resolvable",
+   "generates": "One story may answer it, once, at a stated cost. The answer must not generalise.",
+   "sources": []
+  },
+  {
+   "id": "M-12",
+   "question": "Which of the Five voted against Malachar's peerage, if any?",
+   "budget": "resolvable",
+   "generates": "A fair-play question the Conclave scenes can close.",
+   "sources": [
+    ".arcanea/lore/ELDRIANS_STAGING.md:127"
+   ]
+  },
+  {
+   "id": "M-13",
+   "question": "What does the tenth bar of the cage cost Shinkami?",
+   "budget": "oblique-only",
+   "generates": "A refusal held for three thousand years is not free, and no one at the Convergence knows the price.",
+   "sources": [
+    "book/legends-of-arcanea/II_THE_TEN_GUARDIANS.md:428",
+    ".arcanea/lore/STORY_ENGINE.md:110"
+   ]
+  }
+ ]
+}

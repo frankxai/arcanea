@@ -1,0 +1,20 @@
+%abc-2.1
+% STAGING: unrendered and unauditioned. Written as text; no MIDI or audio has been produced from it.
+% Purpose: a four-voice chorale for the Cadence. Four voices move in separate lines, then converge
+% until all four sing one pitch. The doctrine, heard: many answers, then one answer.
+% Reading: the last two bars are unison on the tonic. The silence after is the Evened.
+X:1
+T:The Cadence (chorale for the Evenhand)
+C:Arcanea Canon Bible, STAGING 2026-12-10
+M:4/4
+L:1/4
+Q:1/4=60
+K:Dm
+V:1 name=Soprano
+d2 e2 | f2 g2 | a2 g2 | f4 | e2 d2 | d2 d2 | d4 | d4 |]
+V:2 name=Alto
+A2 B2 | c2 d2 | e2 d2 | c4 | B2 A2 | A2 d2 | d4 | d4 |]
+V:3 name=Tenor
+F2 G2 | A2 B2 | c2 B2 | A4 | G2 F2 | F2 d2 | d4 | d4 |]
+V:4 name=Bass
+D2 E2 | F2 G2 | A2 G2 | F4 | E2 D2 | D2 d2 | d4 | d4 |]
