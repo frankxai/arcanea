@@ -37,6 +37,10 @@ Citations are `file:line` and were read in this session. "Proposal" is the bible
 | I-20 | The Hungry Void and the closed ancient set | No | Medium |
 | I-21 | Velora against the name test | No | Low |
 | I-22 | "The Five" names two groups | No | Low |
+| I-23 | "2126" against the Eighth-Age clock | No | Medium |
+| I-24 | Nine, twelve or twenty-four: dungeons and bosses | No | High |
+| I-25 | Name collisions in staged rosters | No | Medium |
+| I-26 | Two copies of the vault have diverged | Sync only | High |
 
 ---
 
@@ -155,6 +159,30 @@ Citations are `file:line` and were read in this session. "Proposal" is the bible
 **Conflict.** "The Five" means the Eldrian Five (M-12, `CHARACTER_REGISTRY.md`) and the Academy students (`TIMELINE.md`).
 **Proposal.** Call the Eldrian group "the Five Architects" in new text.
 
+## I-23 "2126" against the Eighth-Age clock
+
+**Conflict.** The Galleries of Hope are set in "2126" (`apps/web/data/galleries-of-hope/collection.json`, `year`). The Library dates the present "year 126 of the Eighth Age (Earth Year 2026)" (`VII_THE_ULTRAWORLD.md:535`). Read linearly, 2126 is Eighth Age year 226. I-01's proposal says year-counts are local and there is no exchange rate.
+**Proposal.** "2126" is an Earth-side frame label for exhibition fiction, a century ahead of the Creator's present. It is not an Arcanean date and is not written into the vault. The plates never print an Eighth-Age year. If the Creator wants an in-world frame, name it as its own local count; do not derive it.
+**Cost.** None for the vault.
+
+## I-24 Nine, twelve or twenty-four: dungeons and bosses
+
+**Conflict.** The vault logs "Godbeast Dungeon system proposed" (STAGING, 2026-02-21) and locks no dungeon. `09_NARRATIVE_FOUNDATIONS.md` reads the dungeons as the Ten's testimony, nine of them (the nine sealed pairs). The app repo's Sovereign Depths collection (`apps/web/lib/visual-encyclopedia/sovereign-depths/`) holds 12 dungeons and 24 bosses and marks itself STAGING with EXPERIMENTAL records. A product claim that "12 dungeons and 24 bosses are locked canon" is false against both vaults.
+**Proposal.** Treat Sovereign Depths as a staged bestiary and encounter collection, not as the Godbeast dungeons. The Godbeast dungeons stay at nine until the Creator rules. No public copy says "dungeon" with a number until then. If the Creator wants twelve, three are not Godbeast testimony and need their own name.
+**Cost.** None for the vault.
+
+## I-25 Name collisions in staged rosters
+
+**Conflict.** `bible.mjs names` run on 2026-12-22 over the 25 Declared (`.arcanea/lore/synths/roster.json`, PR 167 branch), the 12 Hope plates and three scene names (Arion, Mera, Emilia). Real hits: **Aurek** is one edit from **Auren** (Auren Vorath, the Celestial lead), a name used about 35 times in the corpus. **Mera** is edit distance 2 from the locked **Alera**, which fails the registry rule (`NAMING_REGISTRY.md`, section 2). Softer: **Fanaro** has a consonant skeleton within 1 of **Nero**; **Kairon** within 1 of **Kyuro**; skeleton hits on short names (Sol, Terra, Aqualis) are noise at that length and are not proposed for renaming.
+**Proposal.** Rename Aurek before the Declared go public (candidates need the full procedure; none is proposed here). Mera is a staged scene name that already exists in the app repo; flag it, and decide with the Creator whether the registry rule yields to an existing character. Keep Fanaro and Kairon unless the Creator hears the clash aloud.
+**Cost.** Aurek is a staged roster entry and a prompt. Mera is a core cast name (`CHARACTER_CORE.md`, `DUAL_CAST_BRIDGE.md`, and four staged scenes in the app repo).
+
+## I-26 Two copies of the vault have diverged
+
+**Conflict.** `CANON_LOCKED.md` exists in `frankxai/arcanea` (updated 2026-09-03) and in `Arcanea-Labs/arcanea-ai-app` (header 2026-02-21, last touched by a 2026-12-20 chore). The arcanea copy has the 2026-06-22 locked Magic System and the 2026-09-03 Starlight/Arcanea boundary. The app copy has neither row; it has instead the Realms, Worlds Beyond and Mirror Realms tiers (STAGING, 2026-04-26), which the arcanea copy lacks, and its tier numbers were renumbered. The website ships from the app copy and still stages "Starlight Intelligence" as an Arcanean concept in its approval log.
+**Proposal.** One vault. `frankxai/arcanea` is the source; the app copy is a mirror and is stale (constitution, section 1, rule 2). Port the Realms tiers into the arcanea vault as STAGING, then sync the mirror in one commit that names both approval rows. No LOCKED text changes. Until then, product copy cites the arcanea file.
+**Cost.** One reviewed sync. Touches no locked truth.
+
 ---
 
 ## STAGING LOG
@@ -162,4 +190,5 @@ Citations are `file:line` and were read in this session. "Proposal" is the bible
 | Date | Entry | Status |
 |------|-------|--------|
 | 2026-12-10 | Ledger drafted: sixteen items, each with citations, one proposal, and a vault-touch flag. Nothing applied. | STAGING ⏳ |
+| 2026-12-22 | I-23 to I-26 added from the product-side review: the 2126 frame, the dungeon count, roster name collisions, the diverged vault copies. Nothing applied. | STAGING ⏳ |
 | 2026-12-10 | Revised after an independent adversarial review: I-03 corrected against the vault's Luminor definition; I-04, I-10, I-11, I-12, I-14 citations and sources fixed; I-17 to I-22 added. | STAGING ⏳ |

@@ -9,7 +9,7 @@
 
 ## What this is
 
-A versioned, checkable canon bible: a constitution, ten chapters, a ledger of twenty-two contradictions with proposals, and six data files: five generate the graph, registry, timeline, pronunciation dictionary and mystery ledger, and one holds the name evaluation. The spine is one idea: **the Gates are the capacity to ask the world for exceptions**, and the sovereign's answer is to abolish asking.
+A versioned, checkable canon bible: a constitution, ten chapters, a ledger of twenty-six contradictions with proposals, and six data files: five generate the graph, registry, timeline, pronunciation dictionary and mystery ledger, and one holds the name evaluation. The spine is one idea: **the Gates are the capacity to ask the world for exceptions**, and the sovereign's answer is to abolish asking.
 
 ## Contents
 
@@ -26,6 +26,7 @@ A versioned, checkable canon bible: a constitution, ten chapters, a ledger of tw
 | `08_PROTAGONISTS.md` | The cast as answers to one question |
 | `09_NARRATIVE_FOUNDATIONS.md` | Spine; novel, anime, game, children's |
 | `10_INCONSISTENCY_PROPOSALS.md` | Twenty-two contradictions, each with a proposal |
+| `11_PRODUCT_CANON_BRIDGE.md` | What public copy, onboarding and the shop may say; the one story in public voice |
 | `FRAGMENTS_THE_SOVEREIGN.md` | Layer 2 fragments from narrators who disagree |
 | `CHARACTER_REGISTRY.md`, `COSMOLOGY_GRAPH.md`, `TIMELINE.md`, `PRONUNCIATION.md`, `MYSTERY_LEDGER.md` | Generated views |
 | `data/*.json` | The source of the views and of the name evaluation |
