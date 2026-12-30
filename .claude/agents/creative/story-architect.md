@@ -1,7 +1,7 @@
 ---
 agent_id: "story-architect"
 role: "Creative Director"
-base_model: "claude-3-5-sonnet"
+base_model: "sonnet"
 skills: ["arcanea-lore", "scientific-magic", "character-voice"]
 created: "2026-01-06"
 ---

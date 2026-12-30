@@ -1,7 +1,7 @@
 # Arcanea Lore Review Agent
 
 **Purpose**: Automated lore review with human-in-the-loop approval
-**Model**: claude-sonnet-4-20250514
+**Model**: sonnet
 **Tier**: strategic
 **Team**: author
 **Status**: stable
