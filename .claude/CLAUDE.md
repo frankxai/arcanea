@@ -102,7 +102,7 @@ The Arcanean Design System uses a cosmic theme:
 - **Accent**: Gold Bright (#ffd700)
 - **Fonts**: Geist (display + body), Instrument Serif (editorial accent), JetBrains Mono (code) — never Cinzel, Space Grotesk, or Inter
 - **Effects**: Glass morphism, aurora gradients, cosmic glows
-- **Canonical**: `@arcanea/design-system` v0.2.0 (production repo `arcanea-ai-app`); background #09090b; Framer Motion via `domAnimation`, never `domMax`
+- **Canonical**: `@arcanea/design-system` v0.3.0 (production repo `arcanea-ai-app`); background #09090b; Framer Motion via `domAnimation`, never `domMax`
 
 ---
 
@@ -132,7 +132,7 @@ book/
 ```
 
 ### Content Loader
-Use `lib/content/` for programmatic access:
+Use `apps/web/lib/content/` for programmatic access:
 ```typescript
 import { getCollections, getText, getTextsForSituation } from '@/lib/content';
 
@@ -166,7 +166,7 @@ const texts = await getTextsForSituation('stuck');
 2. **Structure**: Clear sections, meaningful whitespace
 3. **Philosophy**: Always actionable - wisdom must be usable
 4. **Inclusivity**: Universal truths, no cultural appropriation
-5. **Canon**: Always reference ARCANEA_CANON.md for consistency
+5. **Canon**: Always reference `.arcanea/lore/CANON_LOCKED.md` for consistency
 
 ### Content Alignment Checklist
 - [ ] Uses Lumina/Nero duality (not generic light/darkness)
@@ -208,16 +208,16 @@ Every interaction should move the user toward:
 ### Common Tasks
 - **Add new Library text**: Create MD file in appropriate `/book/` collection
 - **Check canon**: Reference `.arcanea/lore/CANON_LOCKED.md`
-- **Design new UI**: Follow Arcanean Design System in `styles/themes/`
+- **Design new UI**: Follow Arcanean Design System in `apps/web/styles/themes/`
 - **Write narrative content**: Channel the Library voice - elevated, practical, inclusive
 
 ### File Locations
 - **Canon reference**: `.arcanea/lore/CANON_LOCKED.md`
-- **Design tokens**: `styles/themes/arcanean-colors.css`
-- **UI components**: `components/ui/`
-- **Content types**: `lib/content/types.ts`
-- **AI services**: `lib/services/ai/`
-- **Supabase client**: `lib/supabase.ts`
+- **Design tokens**: `apps/web/styles/themes/arcanean-colors.css`
+- **UI components**: `apps/web/components/ui/`
+- **Content types**: `apps/web/lib/content/types.ts`
+- **AI services**: `apps/web/lib/ai-core/`
+- **Supabase client**: `apps/web/lib/supabase.ts`
 
 
 <claude-mem-context>
