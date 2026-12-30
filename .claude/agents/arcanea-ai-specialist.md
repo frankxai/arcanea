@@ -153,7 +153,7 @@ export class Luminor {
   private getModel() {
     return this.config.model === 'gemini'
       ? google('gemini-2.0-flash-exp')
-      : anthropic('claude-3-5-sonnet-20241022');
+      : anthropic('claude-sonnet-5-6');
   }
 
   private formatMessages(messages: Message[], context?: ConversationContext) {
@@ -610,7 +610,7 @@ export async function logAPIUsage(
 ) {
   const costs = {
     'gemini-2.0-flash': { input: 0.000075, output: 0.0003 },
-    'claude-3.5-sonnet': { input: 0.003, output: 0.015 },
+    'claude-sonnet-5-6': { input: 0.002, output: 0.01 },
     'gpt-4-turbo': { input: 0.01, output: 0.03 }
   };
 
